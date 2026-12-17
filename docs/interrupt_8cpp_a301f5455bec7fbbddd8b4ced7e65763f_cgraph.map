@@ -1,9 +1,0 @@
-<map id="interrupt_register" name="interrupt_register">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,56,124,83"/>
-<area shape="rect" id="Node000002" href="$interrupt_8cpp.html#a90b4b5777633e9d33734b38c8ec9f2d5" title=" " alt="" coords="172,5,277,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,53,168,36,163,39,110,58"/>
-<area shape="rect" id="Node000003" href="$interrupt_8cpp.html#a0c8cd452816de9aa0a7bf216ee9132fd" title=" " alt="" coords="189,56,260,83"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="124,67,176,68,171,70,124,72"/>
-<area shape="rect" id="Node000004" href="$interrupt_8cpp.html#a6f27e4fbf49bc5e38a7b0df51a790b3e" title=" " alt="" coords="187,107,262,133"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="110,81,175,103,170,105,109,86"/>
-</map>

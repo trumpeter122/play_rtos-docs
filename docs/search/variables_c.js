@@ -1,7 +1,8 @@
 var searchData=
 [
-  ['t_0',['t',['../structtask__context__t.html#acfa1ff98d99097d2c135bed387dd87f1',1,'task_context_t']]],
-  ['task_5fid_1',['task_id',['../structtrace__record__t.html#a05cd572caa1a0f30f2169a798473fb4e',1,'trace_record_t']]],
-  ['tick_2',['tick',['../structtrace__record__t.html#a2de31ab41465a9d5d9d087f3138d0a71',1,'trace_record_t']]],
-  ['token_3',['token',['../structsem__t.html#affa9bce71e4ab0bb9b710875a0ad19b7',1,'sem_t']]]
+  ['wait_5ftrace_0',['wait_trace',['../structtcb__t.html#ab6fd59bd49b0efdafaca794f91249ec3',1,'tcb_t']]],
+  ['waiter_5fcount_1',['waiter_count',['../structsem__t.html#aa972677f5d7a2d05d5abaa173805eb96',1,'sem_t']]],
+  ['waiters_2',['waiters',['../structsem__t.html#a498274b8624115165f7e001a33cf00a2',1,'sem_t']]],
+  ['wake_5fon_5ftick_3',['wake_on_tick',['../structtcb__t.html#a7d74056621778400518973a48863a3f4',1,'tcb_t']]],
+  ['wake_5ftick_4',['wake_tick',['../structtcb__t.html#a6f737e1d7b5ac4fe94d826d31a713a44',1,'tcb_t']]]
 ];

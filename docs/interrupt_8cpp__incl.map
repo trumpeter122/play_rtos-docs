@@ -1,9 +1,0 @@
-<map id="src/drivers/interrupt.cpp" name="src/drivers/interrupt.cpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="40,5,199,32"/>
-<area shape="rect" id="Node000002" href="$interrupt_8h.html" title=" " alt="" coords="32,80,111,107"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,30,90,69,86,66,110,35"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="135,80,200,107"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="129,30,154,67,148,67,127,35"/>
-<area shape="rect" id="Node000003" href="$interrupt__sources_8h.html" title=" " alt="" coords="5,155,138,181"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="73,105,74,140,69,138,70,109"/>
-</map>

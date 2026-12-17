@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['period_5fticks_0',['period_ticks',['../structtcb__t.html#acafbb8257c846573bc023cff83962b58',1,'tcb_t']]],
-  ['priority_1',['priority',['../structtcb__t.html#a09ae1a47b57752388c96da17a595f7c1',1,'tcb_t']]]
+  ['ra_0',['ra',['../structtask__context__t.html#a8ec0653654760ea78908e68836f400f1',1,'task_context_t']]]
 ];

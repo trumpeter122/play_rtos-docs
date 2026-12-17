@@ -1,9 +1,0 @@
-<map id="cpu_freq_hz" name="cpu_freq_hz">
-<area shape="rect" id="Node000001" title=" " alt="" coords="261,31,353,57"/>
-<area shape="rect" id="Node000002" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="144,5,193,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="243,33,193,26,193,20,249,32"/>
-<area shape="rect" id="Node000004" href="$group__kernel__trace.html#gaf4e722cf5a8e657cb40cedf429421a97" title="Print the recorded trace to the console (cout)." alt="" coords="124,56,213,83"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="248,55,214,64,213,59,243,56"/>
-<area shape="rect" id="Node000003" href="$boot_8c.html#ab14eb123f642e320218491d114b6418b" title=" " alt="" coords="5,5,76,32"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="126,20,77,21,76,16,131,17"/>
-</map>

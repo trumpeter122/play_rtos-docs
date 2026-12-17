@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['handling_0',['Interrupt handling',['../architecture.html#arch_interrupts',1,'']]]
+  ['kernel_20design_0',['Kernel design',['../kernel_design.html',1,'index']]]
 ];

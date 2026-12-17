@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['cpu_5fint_5flines_0',['CPU_INT_LINES',['../interrupt_8cpp.html#ab414bfe704cd0a1fc9798da0bc0fff9c',1,'interrupt.cpp']]]
+  ['idle_5fstack_5fsize_0',['IDLE_STACK_SIZE',['../scheduler_8cpp.html#a5a4eaedba6ce2dd34d625fb9114c8483',1,'scheduler.cpp']]],
+  ['idle_5ftask_5fid_1',['IDLE_TASK_ID',['../scheduler_8cpp.html#a20cc43d0046b2ac33d6880bd621a19c2',1,'scheduler.cpp']]]
 ];

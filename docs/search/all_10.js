@@ -1,8 +1,8 @@
 var searchData=
 [
-  ['ra_0',['ra',['../structtask__context__t.html#a8ec0653654760ea78908e68836f400f1',1,'task_context_t']]],
-  ['reg_5fread_1',['reg_read',['../cycle_8cpp.html#a9f08241d9072f88ca8d6b3907659277f',1,'reg_read(uintptr_t addr):&#160;cycle.cpp'],['../gpio_8cpp.html#a9f08241d9072f88ca8d6b3907659277f',1,'reg_read(uintptr_t addr):&#160;gpio.cpp'],['../interrupt_8cpp.html#a0c8cd452816de9aa0a7bf216ee9132fd',1,'reg_read(uintptr_t a):&#160;interrupt.cpp'],['../uart_8cpp.html#a9f08241d9072f88ca8d6b3907659277f',1,'reg_read(uintptr_t addr):&#160;uart.cpp'],['../usb__serial_8cpp.html#a9f08241d9072f88ca8d6b3907659277f',1,'reg_read(uintptr_t addr):&#160;usb_serial.cpp'],['../boot_8c.html#a9f08241d9072f88ca8d6b3907659277f',1,'reg_read(uintptr_t addr):&#160;boot.c']]],
-  ['reg_5fwrite_2',['reg_write',['../cycle_8cpp.html#a1883b06b41aed550fe6d6c85108d34b6',1,'reg_write(uintptr_t addr, uint32_t val):&#160;cycle.cpp'],['../gpio_8cpp.html#a1883b06b41aed550fe6d6c85108d34b6',1,'reg_write(uintptr_t addr, uint32_t val):&#160;gpio.cpp'],['../interrupt_8cpp.html#a6f27e4fbf49bc5e38a7b0df51a790b3e',1,'reg_write(uintptr_t a, uint32_t v):&#160;interrupt.cpp'],['../uart_8cpp.html#a1883b06b41aed550fe6d6c85108d34b6',1,'reg_write(uintptr_t addr, uint32_t val):&#160;uart.cpp'],['../usb__serial_8cpp.html#a1883b06b41aed550fe6d6c85108d34b6',1,'reg_write(uintptr_t addr, uint32_t val):&#160;usb_serial.cpp'],['../boot_8c.html#a1883b06b41aed550fe6d6c85108d34b6',1,'reg_write(uintptr_t addr, uint32_t val):&#160;boot.c']]],
-  ['run_5ffini_5farray_3',['run_fini_array',['../boot_8c.html#a09e3a4ebd08254756731337777022faf',1,'boot.c']]],
-  ['run_5finit_5farray_4',['run_init_array',['../boot_8c.html#a39006fadd160e9ff996b07d6e67f08b2',1,'boot.c']]]
+  ['wait_5ftrace_0',['wait_trace',['../structtcb__t.html#ab6fd59bd49b0efdafaca794f91249ec3',1,'tcb_t']]],
+  ['waiter_5fcount_1',['waiter_count',['../structsem__t.html#aa972677f5d7a2d05d5abaa173805eb96',1,'sem_t']]],
+  ['waiters_2',['waiters',['../structsem__t.html#a498274b8624115165f7e001a33cf00a2',1,'sem_t']]],
+  ['wake_5fon_5ftick_3',['wake_on_tick',['../structtcb__t.html#a7d74056621778400518973a48863a3f4',1,'tcb_t']]],
+  ['wake_5ftick_4',['wake_tick',['../structtcb__t.html#a6f737e1d7b5ac4fe94d826d31a713a44',1,'tcb_t']]]
 ];

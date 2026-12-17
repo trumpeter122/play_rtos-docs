@@ -1,9 +1,0 @@
-<map id="pin_valid" name="pin_valid">
-<area shape="rect" id="Node000001" title=" " alt="" coords="159,56,231,83"/>
-<area shape="rect" id="Node000002" href="$gpio_8cpp.html#a2fdab3efc517449f51193a6ff3000be1" title=" " alt="" coords="5,5,111,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,52,96,35,96,30,147,50"/>
-<area shape="rect" id="Node000003" href="$gpio_8cpp.html#a3a2afcc4f26b7c1dd7b90e4b83c411cb" title=" " alt="" coords="23,56,93,83"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="141,71,94,72,93,67,145,68"/>
-<area shape="rect" id="Node000004" href="$gpio_8cpp.html#a7b47a6000f18464a8f254571ff49314f" title=" " alt="" coords="23,107,93,133"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="147,87,94,110,93,105,141,89"/>
-</map>

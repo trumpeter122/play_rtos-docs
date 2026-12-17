@@ -140,7 +140,7 @@ Macros</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:ga4c11fbab4082497a7378d208d849dbbf" id="r_ga4c11fbab4082497a7378d208d849dbbf"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ga4c11fbab4082497a7378d208d849dbbf">scheduler_add_task</a> (<a class="el" href="structtcb__t.html">tcb_t</a> *tcb, <a class="el" href="group__kernel__task.html#gab2f530464b1ed4c810e5e4b2bb2a2bbe">task_id_t</a> id, <a class="el" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> priority, <a class="el" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *stack_base, <a class="el" href="types_8h.html#a6fa5338add8bfb898086635dc01b3ff0">base_t</a> stack_size, <a class="el" href="group__kernel__task.html#ga5a9f334b67446b332a8656e8a57cb9bc">task_entry_t</a> entry, void *arg, <a class="el" href="types_8h.html#a06896e8c53f721507066c079052171f8">uint32_t</a> period_ticks)</td></tr>
+<tr class="memitem:ga4c11fbab4082497a7378d208d849dbbf" id="r_ga4c11fbab4082497a7378d208d849dbbf"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ga4c11fbab4082497a7378d208d849dbbf">scheduler_add_task</a> (<a class="el" href="structtcb__t.html">tcb_t</a> *tcb, <a class="el" href="group__kernel__task.html#gab2f530464b1ed4c810e5e4b2bb2a2bbe">task_id_t</a> id, uint8_t priority, uint8_t *stack_base, base_t stack_size, <a class="el" href="group__kernel__task.html#ga5a9f334b67446b332a8656e8a57cb9bc">task_entry_t</a> entry, void *arg, uint32_t period_ticks)</td></tr>
 <tr class="memdesc:ga4c11fbab4082497a7378d208d849dbbf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a task and register it with the scheduler.  <br /></td></tr>
 <tr class="memitem:gac3343b89813d780e5cb54d5e0b013d35" id="r_gac3343b89813d780e5cb54d5e0b013d35"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#gac3343b89813d780e5cb54d5e0b013d35">scheduler_start</a> (void) __attribute__((noreturn))</td></tr>
 <tr class="memdesc:gac3343b89813d780e5cb54d5e0b013d35"><td class="mdescLeft">&#160;</td><td class="mdescRight">Start multitasking.  <br /></td></tr>
@@ -148,9 +148,9 @@ Functions</h2></td></tr>
 <tr class="memdesc:gadf725ebd3414f15da4694c553da1fd62"><td class="mdescLeft">&#160;</td><td class="mdescRight">Run the highest-priority ready task.  <br /></td></tr>
 <tr class="memitem:ga0e191c376c22b3d5ca4918ffe1797094" id="r_ga0e191c376c22b3d5ca4918ffe1797094"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga0e191c376c22b3d5ca4918ffe1797094">scheduler_tick</a> (void)</td></tr>
 <tr class="memdesc:ga0e191c376c22b3d5ca4918ffe1797094"><td class="mdescLeft">&#160;</td><td class="mdescRight">Advance the system tick.  <br /></td></tr>
-<tr class="memitem:gaf29142bc02aa5e3b5b34c749d1ff462c" id="r_gaf29142bc02aa5e3b5b34c749d1ff462c"><td class="memItemLeft"><a class="el" href="types_8h.html#a06896e8c53f721507066c079052171f8">uint32_t</a>&#160;</td><td class="memItemRight"><a class="el" href="#gaf29142bc02aa5e3b5b34c749d1ff462c">scheduler_ticks</a> (void)</td></tr>
+<tr class="memitem:gaf29142bc02aa5e3b5b34c749d1ff462c" id="r_gaf29142bc02aa5e3b5b34c749d1ff462c"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#gaf29142bc02aa5e3b5b34c749d1ff462c">scheduler_ticks</a> (void)</td></tr>
 <tr class="memdesc:gaf29142bc02aa5e3b5b34c749d1ff462c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the number of ticks since start-up.  <br /></td></tr>
-<tr class="memitem:ga0c1f06be3fbad5b0da633c8028ea439c" id="r_ga0c1f06be3fbad5b0da633c8028ea439c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga0c1f06be3fbad5b0da633c8028ea439c">scheduler_delay</a> (<a class="el" href="types_8h.html#a06896e8c53f721507066c079052171f8">uint32_t</a> ticks)</td></tr>
+<tr class="memitem:ga0c1f06be3fbad5b0da633c8028ea439c" id="r_ga0c1f06be3fbad5b0da633c8028ea439c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga0c1f06be3fbad5b0da633c8028ea439c">scheduler_delay</a> (uint32_t ticks)</td></tr>
 <tr class="memdesc:ga0c1f06be3fbad5b0da633c8028ea439c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Block the calling task for a number of ticks.  <br /></td></tr>
 <tr class="memitem:ga556d7aae9dbbc1b0600af8000450430d" id="r_ga556d7aae9dbbc1b0600af8000450430d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga556d7aae9dbbc1b0600af8000450430d">scheduler_wait_period</a> (void)</td></tr>
 <tr class="memdesc:ga556d7aae9dbbc1b0600af8000450430d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Block the calling periodic task until its next release.  <br /></td></tr>
@@ -198,17 +198,17 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>priority</em></span>, </td>
+          <td class="paramtype">uint8_t</td>          <td class="paramname"><span class="paramname"><em>priority</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *</td>          <td class="paramname"><span class="paramname"><em>stack_base</em></span>, </td>
+          <td class="paramtype">uint8_t *</td>          <td class="paramname"><span class="paramname"><em>stack_base</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="types_8h.html#a6fa5338add8bfb898086635dc01b3ff0">base_t</a></td>          <td class="paramname"><span class="paramname"><em>stack_size</em></span>, </td>
+          <td class="paramtype">base_t</td>          <td class="paramname"><span class="paramname"><em>stack_size</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -223,7 +223,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="types_8h.html#a06896e8c53f721507066c079052171f8">uint32_t</a></td>          <td class="paramname"><span class="paramname"><em>period_ticks</em></span>&#160;)</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>period_ticks</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -271,7 +271,7 @@ Here is the call graph for this function:</div>
         <tr>
           <td class="memname">void scheduler_delay </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="types_8h.html#a06896e8c53f721507066c079052171f8">uint32_t</a></td>          <td class="paramname"><span class="paramname"><em>ticks</em></span></td><td>)</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>ticks</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -331,7 +331,7 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__kernel__sched_gadf725ebd3414f15da4694c553da1fd62_cgraph.svg" width="554" height="418"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__kernel__sched_gadf725ebd3414f15da4694c553da1fd62_cgraph.svg" width="522" height="392"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -397,7 +397,7 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__kernel__sched_ga0e191c376c22b3d5ca4918ffe1797094_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__kernel__sched_ga0e191c376c22b3d5ca4918ffe1797094_cgraph.svg" width="100%" height="594"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -409,7 +409,7 @@ Here is the call graph for this function:</div>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="types_8h.html#a06896e8c53f721507066c079052171f8">uint32_t</a> scheduler_ticks </td>
+          <td class="memname">uint32_t scheduler_ticks </td>
           <td>(</td>
           <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>

@@ -157,11 +157,11 @@ Enumerations</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:ga6f5773b8b176c71103e6822173668f4a" id="r_ga6f5773b8b176c71103e6822173668f4a"><td class="memItemLeft">static <a class="el" href="types_8h.html#a6fa5338add8bfb898086635dc01b3ff0">base_t</a>&#160;</td><td class="memItemRight"><a class="el" href="#ga6f5773b8b176c71103e6822173668f4a">critical_enter</a> (void)</td></tr>
+<tr class="memitem:ga6f5773b8b176c71103e6822173668f4a" id="r_ga6f5773b8b176c71103e6822173668f4a"><td class="memItemLeft">static base_t&#160;</td><td class="memItemRight"><a class="el" href="#ga6f5773b8b176c71103e6822173668f4a">critical_enter</a> (void)</td></tr>
 <tr class="memdesc:ga6f5773b8b176c71103e6822173668f4a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enter a critical section by disabling interrupts.  <br /></td></tr>
-<tr class="memitem:ga03aeacdf273776d68fc5cc62eb3e679b" id="r_ga03aeacdf273776d68fc5cc62eb3e679b"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ga03aeacdf273776d68fc5cc62eb3e679b">critical_exit</a> (<a class="el" href="types_8h.html#a6fa5338add8bfb898086635dc01b3ff0">base_t</a> prev)</td></tr>
+<tr class="memitem:ga03aeacdf273776d68fc5cc62eb3e679b" id="r_ga03aeacdf273776d68fc5cc62eb3e679b"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ga03aeacdf273776d68fc5cc62eb3e679b">critical_exit</a> (base_t prev)</td></tr>
 <tr class="memdesc:ga03aeacdf273776d68fc5cc62eb3e679b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Leave a critical section.  <br /></td></tr>
-<tr class="memitem:ga32c201cda808dbdcf0879a07c4cfcf93" id="r_ga32c201cda808dbdcf0879a07c4cfcf93"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga32c201cda808dbdcf0879a07c4cfcf93">sem_init</a> (<a class="el" href="structsem__t.html">sem_t</a> *sem, <a class="el" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> initial_token)</td></tr>
+<tr class="memitem:ga32c201cda808dbdcf0879a07c4cfcf93" id="r_ga32c201cda808dbdcf0879a07c4cfcf93"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga32c201cda808dbdcf0879a07c4cfcf93">sem_init</a> (<a class="el" href="structsem__t.html">sem_t</a> *sem, uint8_t initial_token)</td></tr>
 <tr class="memdesc:ga32c201cda808dbdcf0879a07c4cfcf93"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize a semaphore.  <br /></td></tr>
 <tr class="memitem:gaba3586ba5d75f82071f18b1b4e3b61f2" id="r_gaba3586ba5d75f82071f18b1b4e3b61f2"><td class="memItemLeft"><a class="el" href="#ga0338e2752f69af99c4a17ee7136be4b9">sem_result_t</a>&#160;</td><td class="memItemRight"><a class="el" href="#gaba3586ba5d75f82071f18b1b4e3b61f2">sem_take</a> (<a class="el" href="structsem__t.html">sem_t</a> *sem)</td></tr>
 <tr class="memdesc:gaba3586ba5d75f82071f18b1b4e3b61f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Take the semaphore, blocking the calling task until it is available.  <br /></td></tr>
@@ -249,7 +249,7 @@ Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="types_8h.html#a6fa5338add8bfb898086635dc01b3ff0">base_t</a> critical_enter </td>
+          <td class="memname">base_t critical_enter </td>
           <td>(</td>
           <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -264,12 +264,11 @@ Functions</h2></td></tr>
 
 <p>Enter a critical section by disabling interrupts. </p>
 <p>Clears <span class="tt">mstatus.MIE</span> and returns the previous <span class="tt">mstatus</span>, which must be passed to the matching <a class="el" href="#ga03aeacdf273776d68fc5cc62eb3e679b" title="Leave a critical section.">critical_exit()</a>. Critical sections can be nested: only the outermost <a class="el" href="#ga03aeacdf273776d68fc5cc62eb3e679b" title="Leave a critical section.">critical_exit()</a> re-enables interrupts.</p>
-<div class="fragment"><div class="line"><a class="code hl_typedef" href="types_8h.html#a6fa5338add8bfb898086635dc01b3ff0">base_t</a> irq = <a class="code hl_function" href="#ga6f5773b8b176c71103e6822173668f4a">critical_enter</a>();</div>
+<div class="fragment"><div class="line">base_t irq = <a class="code hl_function" href="#ga6f5773b8b176c71103e6822173668f4a">critical_enter</a>();</div>
 <div class="line"><span class="comment">// ... access shared state ...</span></div>
 <div class="line"><a class="code hl_function" href="#ga03aeacdf273776d68fc5cc62eb3e679b">critical_exit</a>(irq);</div>
 <div class="ttc" id="agroup__kernel__sync_html_ga03aeacdf273776d68fc5cc62eb3e679b"><div class="ttname"><a href="#ga03aeacdf273776d68fc5cc62eb3e679b">critical_exit</a></div><div class="ttdeci">static void critical_exit(base_t prev)</div><div class="ttdoc">Leave a critical section.</div><div class="ttdef"><b>Definition</b> <a href="critical_8h_source.html#l00047">critical.h:47</a></div></div>
 <div class="ttc" id="agroup__kernel__sync_html_ga6f5773b8b176c71103e6822173668f4a"><div class="ttname"><a href="#ga6f5773b8b176c71103e6822173668f4a">critical_enter</a></div><div class="ttdeci">static base_t critical_enter(void)</div><div class="ttdoc">Enter a critical section by disabling interrupts.</div><div class="ttdef"><b>Definition</b> <a href="critical_8h_source.html#l00033">critical.h:33</a></div></div>
-<div class="ttc" id="atypes_8h_html_a6fa5338add8bfb898086635dc01b3ff0"><div class="ttname"><a href="types_8h.html#a6fa5338add8bfb898086635dc01b3ff0">base_t</a></div><div class="ttdeci">uint32_t base_t</div><div class="ttdef"><b>Definition</b> <a href="types_8h_source.html#l00025">types.h:25</a></div></div>
 </div><!-- fragment --><dl class="section return"><dt>Returns</dt><dd>The previous value of <span class="tt">mstatus</span>. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="critical_8h_source.html#l00033">33</a> of file <a class="el" href="critical_8h_source.html">critical.h</a>.</p>
@@ -295,7 +294,7 @@ Here is the caller graph for this function:</div>
         <tr>
           <td class="memname">void critical_exit </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="types_8h.html#a6fa5338add8bfb898086635dc01b3ff0">base_t</a></td>          <td class="paramname"><span class="paramname"><em>prev</em></span></td><td>)</td>
+          <td class="paramtype">base_t</td>          <td class="paramname"><span class="paramname"><em>prev</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -363,11 +362,11 @@ Here is the caller graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="semaphore_8cpp_source.html#l00041">41</a> of file <a class="el" href="semaphore_8cpp_source.html">semaphore.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="critical_8h_source.html#l00033">critical_enter()</a>, <a class="el" href="critical_8h_source.html#l00047">critical_exit()</a>, <a class="el" href="task_8h_source.html#l00100">tcb_t::id</a>, <a class="el" href="interrupt_8cpp_source.html#l00052">interrupt_in_isr()</a>, <a class="el" href="scheduler_8cpp_source.html#l00069">scheduler_reschedule()</a>, <a class="el" href="semaphore_8h_source.html#l00025">SEM_ERR_ISR_CONTEXT</a>, <a class="el" href="semaphore_8h_source.html#l00024">SEM_OK</a>, <a class="el" href="task_8cpp_source.html#l00094">task_set_state()</a>, <a class="el" href="task_8h_source.html#l00052">TASK_STATE_READY</a>, <a class="el" href="semaphore_8h_source.html#l00037">sem_t::token</a>, <a class="el" href="trace_8h_source.html#l00074">TRACE_REASON_SEM_WAKE</a>, <a class="el" href="trace_8cpp_source.html#l00018">trace_record()</a>, <a class="el" href="trace_8h_source.html#l00049">TRACE_TASK_READY</a>, <a class="el" href="trace_8h_source.html#l00080">TRACE_WAIT_NONE</a>, <a class="el" href="trace_8h_source.html#l00083">TRACE_WAIT_SEM</a>, <a class="el" href="task_8h_source.html#l00110">tcb_t::wait_trace</a>, <a class="el" href="semaphore_8h_source.html#l00039">sem_t::waiter_count</a>, and <a class="el" href="semaphore_8h_source.html#l00038">sem_t::waiters</a>.</p>
+<p class="reference">References <a class="el" href="critical_8h_source.html#l00033">critical_enter()</a>, <a class="el" href="critical_8h_source.html#l00047">critical_exit()</a>, <a class="el" href="task_8h_source.html#l00100">tcb_t::id</a>, <a class="el" href="scheduler_8cpp_source.html#l00069">scheduler_reschedule()</a>, <a class="el" href="semaphore_8h_source.html#l00025">SEM_ERR_ISR_CONTEXT</a>, <a class="el" href="semaphore_8h_source.html#l00024">SEM_OK</a>, <a class="el" href="task_8cpp_source.html#l00094">task_set_state()</a>, <a class="el" href="task_8h_source.html#l00052">TASK_STATE_READY</a>, <a class="el" href="semaphore_8h_source.html#l00037">sem_t::token</a>, <a class="el" href="trace_8h_source.html#l00074">TRACE_REASON_SEM_WAKE</a>, <a class="el" href="trace_8cpp_source.html#l00018">trace_record()</a>, <a class="el" href="trace_8h_source.html#l00049">TRACE_TASK_READY</a>, <a class="el" href="trace_8h_source.html#l00080">TRACE_WAIT_NONE</a>, <a class="el" href="trace_8h_source.html#l00083">TRACE_WAIT_SEM</a>, <a class="el" href="task_8h_source.html#l00110">tcb_t::wait_trace</a>, <a class="el" href="semaphore_8h_source.html#l00039">sem_t::waiter_count</a>, and <a class="el" href="semaphore_8h_source.html#l00038">sem_t::waiters</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__kernel__sync_ga3cf2f18f155009756c05c7ddcc8c824a_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__kernel__sync_ga3cf2f18f155009756c05c7ddcc8c824a_cgraph.svg" width="647" height="459"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -386,7 +385,7 @@ Here is the call graph for this function:</div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>initial_token</em></span>&#160;)</td>
+          <td class="paramtype">uint8_t</td>          <td class="paramname"><span class="paramname"><em>initial_token</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -442,11 +441,11 @@ Here is the call graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="semaphore_8cpp_source.html#l00011">11</a> of file <a class="el" href="semaphore_8cpp_source.html">semaphore.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="critical_8h_source.html#l00033">critical_enter()</a>, <a class="el" href="critical_8h_source.html#l00047">critical_exit()</a>, <a class="el" href="task_8h_source.html#l00100">tcb_t::id</a>, <a class="el" href="interrupt_8cpp_source.html#l00052">interrupt_in_isr()</a>, <a class="el" href="scheduler_8cpp_source.html#l00069">scheduler_reschedule()</a>, <a class="el" href="semaphore_8h_source.html#l00027">SEM_ERR_FULL</a>, <a class="el" href="semaphore_8h_source.html#l00025">SEM_ERR_ISR_CONTEXT</a>, <a class="el" href="semaphore_8h_source.html#l00020">SEM_MAX_WAITERS</a>, <a class="el" href="semaphore_8h_source.html#l00024">SEM_OK</a>, <a class="el" href="task_8cpp_source.html#l00120">task_current()</a>, <a class="el" href="task_8cpp_source.html#l00094">task_set_state()</a>, <a class="el" href="task_8h_source.html#l00054">TASK_STATE_BLOCKED</a>, <a class="el" href="semaphore_8h_source.html#l00037">sem_t::token</a>, <a class="el" href="trace_8h_source.html#l00073">TRACE_REASON_SEM_BLOCK</a>, <a class="el" href="trace_8cpp_source.html#l00018">trace_record()</a>, <a class="el" href="trace_8h_source.html#l00043">TRACE_TASK_BLOCKED</a>, <a class="el" href="trace_8h_source.html#l00083">TRACE_WAIT_SEM</a>, <a class="el" href="task_8h_source.html#l00110">tcb_t::wait_trace</a>, <a class="el" href="semaphore_8h_source.html#l00039">sem_t::waiter_count</a>, <a class="el" href="semaphore_8h_source.html#l00038">sem_t::waiters</a>, and <a class="el" href="task_8h_source.html#l00135">tcb_t::wake_on_tick</a>.</p>
+<p class="reference">References <a class="el" href="critical_8h_source.html#l00033">critical_enter()</a>, <a class="el" href="critical_8h_source.html#l00047">critical_exit()</a>, <a class="el" href="task_8h_source.html#l00100">tcb_t::id</a>, <a class="el" href="scheduler_8cpp_source.html#l00069">scheduler_reschedule()</a>, <a class="el" href="semaphore_8h_source.html#l00027">SEM_ERR_FULL</a>, <a class="el" href="semaphore_8h_source.html#l00025">SEM_ERR_ISR_CONTEXT</a>, <a class="el" href="semaphore_8h_source.html#l00020">SEM_MAX_WAITERS</a>, <a class="el" href="semaphore_8h_source.html#l00024">SEM_OK</a>, <a class="el" href="task_8cpp_source.html#l00120">task_current()</a>, <a class="el" href="task_8cpp_source.html#l00094">task_set_state()</a>, <a class="el" href="task_8h_source.html#l00054">TASK_STATE_BLOCKED</a>, <a class="el" href="semaphore_8h_source.html#l00037">sem_t::token</a>, <a class="el" href="trace_8h_source.html#l00073">TRACE_REASON_SEM_BLOCK</a>, <a class="el" href="trace_8cpp_source.html#l00018">trace_record()</a>, <a class="el" href="trace_8h_source.html#l00043">TRACE_TASK_BLOCKED</a>, <a class="el" href="trace_8h_source.html#l00083">TRACE_WAIT_SEM</a>, <a class="el" href="task_8h_source.html#l00110">tcb_t::wait_trace</a>, <a class="el" href="semaphore_8h_source.html#l00039">sem_t::waiter_count</a>, <a class="el" href="semaphore_8h_source.html#l00038">sem_t::waiters</a>, and <a class="el" href="task_8h_source.html#l00135">tcb_t::wake_on_tick</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__kernel__sync_gaba3586ba5d75f82071f18b1b4e3b61f2_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__kernel__sync_gaba3586ba5d75f82071f18b1b4e3b61f2_cgraph.svg" width="648" height="430"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>

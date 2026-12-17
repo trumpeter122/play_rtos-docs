@@ -1,4 +1,6 @@
 var searchData=
 [
-  ['kernel_20design_0',['Kernel design',['../kernel_design.html',1,'index']]]
+  ['play_5frtos_0',['play_rtos',['../index.html',1,'']]],
+  ['points_1',['Scheduling points',['../kernel_design.html#autotoc_md5',1,'']]],
+  ['policy_2',['Policy',['../kernel_design.html#autotoc_md4',1,'']]]
 ];

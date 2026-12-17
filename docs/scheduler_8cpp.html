@@ -137,19 +137,19 @@ Macros</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:ga4c11fbab4082497a7378d208d849dbbf" id="r_ga4c11fbab4082497a7378d208d849dbbf"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="group__kernel__sched.html#ga4c11fbab4082497a7378d208d849dbbf">scheduler_add_task</a> (<a class="el" href="structtcb__t.html">tcb_t</a> *tcb, <a class="el" href="group__kernel__task.html#gab2f530464b1ed4c810e5e4b2bb2a2bbe">task_id_t</a> id, <a class="el" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> priority, <a class="el" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *stack_base, <a class="el" href="types_8h.html#a6fa5338add8bfb898086635dc01b3ff0">base_t</a> stack_size, <a class="el" href="group__kernel__task.html#ga5a9f334b67446b332a8656e8a57cb9bc">task_entry_t</a> entry, void *arg, <a class="el" href="types_8h.html#a06896e8c53f721507066c079052171f8">uint32_t</a> period_ticks)</td></tr>
+<tr class="memitem:ga4c11fbab4082497a7378d208d849dbbf" id="r_ga4c11fbab4082497a7378d208d849dbbf"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="group__kernel__sched.html#ga4c11fbab4082497a7378d208d849dbbf">scheduler_add_task</a> (<a class="el" href="structtcb__t.html">tcb_t</a> *tcb, <a class="el" href="group__kernel__task.html#gab2f530464b1ed4c810e5e4b2bb2a2bbe">task_id_t</a> id, uint8_t priority, uint8_t *stack_base, base_t stack_size, <a class="el" href="group__kernel__task.html#ga5a9f334b67446b332a8656e8a57cb9bc">task_entry_t</a> entry, void *arg, uint32_t period_ticks)</td></tr>
 <tr class="memdesc:ga4c11fbab4082497a7378d208d849dbbf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a task and register it with the scheduler.  <br /></td></tr>
-<tr class="memitem:a38f6887f24d8f66cb4fa18ca342e192c" id="r_a38f6887f24d8f66cb4fa18ca342e192c"><td class="memItemLeft">static <a class="el" href="types_8h.html#a06896e8c53f721507066c079052171f8">uint32_t</a>&#160;</td><td class="memItemRight"><a class="el" href="#a38f6887f24d8f66cb4fa18ca342e192c">scheduler_ready_mask</a> (void)</td></tr>
+<tr class="memitem:a38f6887f24d8f66cb4fa18ca342e192c" id="r_a38f6887f24d8f66cb4fa18ca342e192c"><td class="memItemLeft">static uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a38f6887f24d8f66cb4fa18ca342e192c">scheduler_ready_mask</a> (void)</td></tr>
 <tr class="memitem:aaf7dbaa628da53b131cfe008fb72b06b" id="r_aaf7dbaa628da53b131cfe008fb72b06b"><td class="memItemLeft">static <a class="el" href="structtcb__t.html">tcb_t</a> *&#160;</td><td class="memItemRight"><a class="el" href="#aaf7dbaa628da53b131cfe008fb72b06b">scheduler_select_next</a> (void)</td></tr>
 <tr class="memitem:gac3343b89813d780e5cb54d5e0b013d35" id="r_gac3343b89813d780e5cb54d5e0b013d35"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__kernel__sched.html#gac3343b89813d780e5cb54d5e0b013d35">scheduler_start</a> (void)</td></tr>
 <tr class="memdesc:gac3343b89813d780e5cb54d5e0b013d35"><td class="mdescLeft">&#160;</td><td class="mdescRight">Start multitasking.  <br /></td></tr>
 <tr class="memitem:gadf725ebd3414f15da4694c553da1fd62" id="r_gadf725ebd3414f15da4694c553da1fd62"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__kernel__sched.html#gadf725ebd3414f15da4694c553da1fd62">scheduler_reschedule</a> (<a class="el" href="group__kernel__trace.html#gaa69c6897a8e36ef67da69e67517f32e7">trace_reason_t</a> reason)</td></tr>
 <tr class="memdesc:gadf725ebd3414f15da4694c553da1fd62"><td class="mdescLeft">&#160;</td><td class="mdescRight">Run the highest-priority ready task.  <br /></td></tr>
-<tr class="memitem:gaf29142bc02aa5e3b5b34c749d1ff462c" id="r_gaf29142bc02aa5e3b5b34c749d1ff462c"><td class="memItemLeft"><a class="el" href="types_8h.html#a06896e8c53f721507066c079052171f8">uint32_t</a>&#160;</td><td class="memItemRight"><a class="el" href="group__kernel__sched.html#gaf29142bc02aa5e3b5b34c749d1ff462c">scheduler_ticks</a> (void)</td></tr>
+<tr class="memitem:gaf29142bc02aa5e3b5b34c749d1ff462c" id="r_gaf29142bc02aa5e3b5b34c749d1ff462c"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="group__kernel__sched.html#gaf29142bc02aa5e3b5b34c749d1ff462c">scheduler_ticks</a> (void)</td></tr>
 <tr class="memdesc:gaf29142bc02aa5e3b5b34c749d1ff462c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the number of ticks since start-up.  <br /></td></tr>
 <tr class="memitem:ga0e191c376c22b3d5ca4918ffe1797094" id="r_ga0e191c376c22b3d5ca4918ffe1797094"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__kernel__sched.html#ga0e191c376c22b3d5ca4918ffe1797094">scheduler_tick</a> (void)</td></tr>
 <tr class="memdesc:ga0e191c376c22b3d5ca4918ffe1797094"><td class="mdescLeft">&#160;</td><td class="mdescRight">Advance the system tick.  <br /></td></tr>
-<tr class="memitem:ga0c1f06be3fbad5b0da633c8028ea439c" id="r_ga0c1f06be3fbad5b0da633c8028ea439c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__kernel__sched.html#ga0c1f06be3fbad5b0da633c8028ea439c">scheduler_delay</a> (<a class="el" href="types_8h.html#a06896e8c53f721507066c079052171f8">uint32_t</a> ticks)</td></tr>
+<tr class="memitem:ga0c1f06be3fbad5b0da633c8028ea439c" id="r_ga0c1f06be3fbad5b0da633c8028ea439c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__kernel__sched.html#ga0c1f06be3fbad5b0da633c8028ea439c">scheduler_delay</a> (uint32_t ticks)</td></tr>
 <tr class="memdesc:ga0c1f06be3fbad5b0da633c8028ea439c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Block the calling task for a number of ticks.  <br /></td></tr>
 <tr class="memitem:ga556d7aae9dbbc1b0600af8000450430d" id="r_ga556d7aae9dbbc1b0600af8000450430d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__kernel__sched.html#ga556d7aae9dbbc1b0600af8000450430d">scheduler_wait_period</a> (void)</td></tr>
 <tr class="memdesc:ga556d7aae9dbbc1b0600af8000450430d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Block the calling periodic task until its next release.  <br /></td></tr>
@@ -159,8 +159,8 @@ Variables</h2></td></tr>
 <tr class="memitem:a236cd25cb17703b53076e0415cb0069a" id="r_a236cd25cb17703b53076e0415cb0069a"><td class="memItemLeft">static <a class="el" href="structtcb__t.html">tcb_t</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a236cd25cb17703b53076e0415cb0069a">g_tasks</a> [8]</td></tr>
 <tr class="memitem:ab05bb717e63ebc7f3f1d37a47860003f" id="r_ab05bb717e63ebc7f3f1d37a47860003f"><td class="memItemLeft">static unsigned&#160;</td><td class="memItemRight"><a class="el" href="#ab05bb717e63ebc7f3f1d37a47860003f">g_num_tasks</a> = 0</td></tr>
 <tr class="memitem:a5ff116403e191cc662e29c0f1750009a" id="r_a5ff116403e191cc662e29c0f1750009a"><td class="memItemLeft">static <a class="el" href="structtcb__t.html">tcb_t</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5ff116403e191cc662e29c0f1750009a">g_idle_tcb</a></td></tr>
-<tr class="memitem:a0b3b0fa62dfddabab05832cd82645f71" id="r_a0b3b0fa62dfddabab05832cd82645f71"><td class="memItemLeft">static <a class="el" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a>&#160;</td><td class="memItemRight"><a class="el" href="#a0b3b0fa62dfddabab05832cd82645f71">g_idle_stack</a> [1024]</td></tr>
-<tr class="memitem:ae618afe1aa27d9fd9cc15dcaf2412056" id="r_ae618afe1aa27d9fd9cc15dcaf2412056"><td class="memItemLeft">static volatile <a class="el" href="types_8h.html#a06896e8c53f721507066c079052171f8">uint32_t</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae618afe1aa27d9fd9cc15dcaf2412056">g_tick_count</a> = 0</td></tr>
+<tr class="memitem:a0b3b0fa62dfddabab05832cd82645f71" id="r_a0b3b0fa62dfddabab05832cd82645f71"><td class="memItemLeft">static uint8_t&#160;</td><td class="memItemRight"><a class="el" href="#a0b3b0fa62dfddabab05832cd82645f71">g_idle_stack</a> [1024]</td></tr>
+<tr class="memitem:ae618afe1aa27d9fd9cc15dcaf2412056" id="r_ae618afe1aa27d9fd9cc15dcaf2412056"><td class="memItemLeft">static volatile uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#ae618afe1aa27d9fd9cc15dcaf2412056">g_tick_count</a> = 0</td></tr>
 </table>
 <a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
 <a id="a5a4eaedba6ce2dd34d625fb9114c8483" name="a5a4eaedba6ce2dd34d625fb9114c8483"></a>
@@ -208,7 +208,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="types_8h.html#a06896e8c53f721507066c079052171f8">uint32_t</a> scheduler_ready_mask </td>
+          <td class="memname">uint32_t scheduler_ready_mask </td>
           <td>(</td>
           <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -281,7 +281,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> g_idle_stack[1024]</td>
+          <td class="memname">uint8_t g_idle_stack[1024]</td>
         </tr>
       </table>
   </td>
@@ -385,7 +385,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">volatile <a class="el" href="types_8h.html#a06896e8c53f721507066c079052171f8">uint32_t</a> g_tick_count = 0</td>
+          <td class="memname">volatile uint32_t g_tick_count = 0</td>
         </tr>
       </table>
   </td>

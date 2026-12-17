@@ -1,10 +1,15 @@
 var searchData=
 [
-  ['first_5fusable_5fline_0',['FIRST_USABLE_LINE',['../interrupt_8cpp.html#a5946407fd7a0ad77ee33f92164fbd19f',1,'interrupt.cpp']]],
-  ['float32_5ft_1',['float32_t',['../types_8h.html#a4611b605e45ab401f02cab15c5e38715',1,'types.h']]],
-  ['float64_5ft_2',['float64_t',['../types_8h.html#ac55f3ae81b5bc9053760baacf57e47f4',1,'types.h']]],
-  ['flow_3',['Boot flow',['../architecture.html#arch_boot',1,'']]],
-  ['flush_4',['flush',['../classOutput.html#a6edb51b6446e79761a695c7ca5aa965d',1,'Output::flush()'],['../output_8cpp.html#a6edb51b6446e79761a695c7ca5aa965d',1,'flush(Output &amp;o):&#160;output.cpp'],['../output_8h.html#a6edb51b6446e79761a695c7ca5aa965d',1,'flush(Output &amp;o):&#160;output.cpp']]],
-  ['free_5',['free',['../malloc_8cpp.html#af07d89f5ceaea0c7c8252cc41fd75f37',1,'free(void *):&#160;malloc.cpp'],['../malloc_8h.html#afbedc913aa4651b3c3b4b3aecd9b4711',1,'free(void *ptr):&#160;malloc.cpp']]],
-  ['from_20an_20interrupt_6',['Switching from an interrupt',['../kernel_design.html#kernel_isr_switch',1,'']]]
+  ['g_5fbuf_0',['g_buf',['../trace_8cpp.html#a947a017a5436c4ee9010dbe72bd5bb76',1,'trace.cpp']]],
+  ['g_5fcommitted_1',['g_committed',['../trace_8cpp.html#a21a8e19f8ba609041ba3de73f4da22fa',1,'trace.cpp']]],
+  ['g_5fcurrent_5ftask_2',['g_current_task',['../task_8cpp.html#afbf89676360b038ccca3ea7ce9afe06c',1,'task.cpp']]],
+  ['g_5fdropped_3',['g_dropped',['../trace_8cpp.html#ae3f42a00a1f38617a1513efd6e414345',1,'trace.cpp']]],
+  ['g_5fidle_5fstack_4',['g_idle_stack',['../scheduler_8cpp.html#a0b3b0fa62dfddabab05832cd82645f71',1,'scheduler.cpp']]],
+  ['g_5fidle_5ftcb_5',['g_idle_tcb',['../scheduler_8cpp.html#a5ff116403e191cc662e29c0f1750009a',1,'scheduler.cpp']]],
+  ['g_5flifecycle_5flocked_6',['g_lifecycle_locked',['../task_8cpp.html#affd2d055b9b58ee0e8b362ce1a07b97e',1,'task.cpp']]],
+  ['g_5fnum_5ftasks_7',['g_num_tasks',['../scheduler_8cpp.html#ab05bb717e63ebc7f3f1d37a47860003f',1,'scheduler.cpp']]],
+  ['g_5fstopped_8',['g_stopped',['../trace_8cpp.html#a54eeed9887996191fbb38f3487f8ac99',1,'trace.cpp']]],
+  ['g_5ftasks_9',['g_tasks',['../scheduler_8cpp.html#a236cd25cb17703b53076e0415cb0069a',1,'scheduler.cpp']]],
+  ['g_5ftick_5fcount_10',['g_tick_count',['../scheduler_8cpp.html#ae618afe1aa27d9fd9cc15dcaf2412056',1,'scheduler.cpp']]],
+  ['graph_11',['Call graph',['../kernel_design.html#kernel_callgraph',1,'']]]
 ];

@@ -122,13 +122,13 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('task_8cpp.html
 <div class="textblock"><code>#include &quot;<a class="el" href="task_8h_source.html">task.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="context__switch_8h_source.html">context_switch.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="critical_8h_source.html">critical.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="interrupt_8h_source.html">drivers/interrupt.h</a>&quot;</code><br />
+<code>#include &quot;drivers/interrupt.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="scheduler_8h_source.html">scheduler.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="trace_8h_source.html">trace.h</a>&quot;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for task.cpp:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="task_8cpp__incl.svg" width="563" height="262"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="task_8cpp__incl.svg" width="510" height="262"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div>
 <p><a href="task_8cpp_source.html">Go to the source code of this file.</a></p>
@@ -140,7 +140,7 @@ Macros</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:gacaeb48eaae926173653e0948454b21a5" id="r_gacaeb48eaae926173653e0948454b21a5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__kernel__task.html#gacaeb48eaae926173653e0948454b21a5">task_stack_init</a> (<a class="el" href="structtcb__t.html">tcb_t</a> *tcb, <a class="el" href="group__kernel__task.html#gab2f530464b1ed4c810e5e4b2bb2a2bbe">task_id_t</a> id, <a class="el" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> priority, <a class="el" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *stack_base, <a class="el" href="types_8h.html#a6fa5338add8bfb898086635dc01b3ff0">base_t</a> stack_size, <a class="el" href="group__kernel__task.html#ga5a9f334b67446b332a8656e8a57cb9bc">task_entry_t</a> entry, void *arg, <a class="el" href="types_8h.html#a06896e8c53f721507066c079052171f8">uint32_t</a> period_ticks)</td></tr>
+<tr class="memitem:gacaeb48eaae926173653e0948454b21a5" id="r_gacaeb48eaae926173653e0948454b21a5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__kernel__task.html#gacaeb48eaae926173653e0948454b21a5">task_stack_init</a> (<a class="el" href="structtcb__t.html">tcb_t</a> *tcb, <a class="el" href="group__kernel__task.html#gab2f530464b1ed4c810e5e4b2bb2a2bbe">task_id_t</a> id, uint8_t priority, uint8_t *stack_base, base_t stack_size, <a class="el" href="group__kernel__task.html#ga5a9f334b67446b332a8656e8a57cb9bc">task_entry_t</a> entry, void *arg, uint32_t period_ticks)</td></tr>
 <tr class="memdesc:gacaeb48eaae926173653e0948454b21a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize a TCB and build the task's initial stack frame.  <br /></td></tr>
 <tr class="memitem:ga148a5c2247933334549054259f666bbd" id="r_ga148a5c2247933334549054259f666bbd"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="group__kernel__task.html#ga148a5c2247933334549054259f666bbd">task_stack_guard_ok</a> (const <a class="el" href="structtcb__t.html">tcb_t</a> *tcb)</td></tr>
 <tr class="memdesc:ga148a5c2247933334549054259f666bbd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check whether a task's stack guard words are intact.  <br /></td></tr>
@@ -148,7 +148,7 @@ Functions</h2></td></tr>
 <tr class="memdesc:ga870b20e686fb8be8620b8f2ebb40df9c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Forbid further task creation.  <br /></td></tr>
 <tr class="memitem:ae2db645db5a5c695308e8f3e41ea25f7" id="r_ae2db645db5a5c695308e8f3e41ea25f7"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ae2db645db5a5c695308e8f3e41ea25f7">task_terminate_and_yield</a> (<a class="el" href="structtcb__t.html">tcb_t</a> *tcb)</td></tr>
 <tr class="memitem:aa0fb77fe4f68c6d2d1f2118f0ca60b82" id="r_aa0fb77fe4f68c6d2d1f2118f0ca60b82"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa0fb77fe4f68c6d2d1f2118f0ca60b82">task_return_trap</a> (void)</td></tr>
-<tr class="memitem:gab0854bcdaad31c0850be30b26cb5759a" id="r_gab0854bcdaad31c0850be30b26cb5759a"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="group__kernel__task.html#gab0854bcdaad31c0850be30b26cb5759a">task_create</a> (<a class="el" href="structtcb__t.html">tcb_t</a> *tcb, <a class="el" href="group__kernel__task.html#gab2f530464b1ed4c810e5e4b2bb2a2bbe">task_id_t</a> id, <a class="el" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> priority, <a class="el" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *stack_base, <a class="el" href="types_8h.html#a6fa5338add8bfb898086635dc01b3ff0">base_t</a> stack_size, <a class="el" href="group__kernel__task.html#ga5a9f334b67446b332a8656e8a57cb9bc">task_entry_t</a> entry, void *arg, <a class="el" href="types_8h.html#a06896e8c53f721507066c079052171f8">uint32_t</a> period_ticks)</td></tr>
+<tr class="memitem:gab0854bcdaad31c0850be30b26cb5759a" id="r_gab0854bcdaad31c0850be30b26cb5759a"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="group__kernel__task.html#gab0854bcdaad31c0850be30b26cb5759a">task_create</a> (<a class="el" href="structtcb__t.html">tcb_t</a> *tcb, <a class="el" href="group__kernel__task.html#gab2f530464b1ed4c810e5e4b2bb2a2bbe">task_id_t</a> id, uint8_t priority, uint8_t *stack_base, base_t stack_size, <a class="el" href="group__kernel__task.html#ga5a9f334b67446b332a8656e8a57cb9bc">task_entry_t</a> entry, void *arg, uint32_t period_ticks)</td></tr>
 <tr class="memdesc:gab0854bcdaad31c0850be30b26cb5759a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a task.  <br /></td></tr>
 <tr class="memitem:ga34b1f57c75b209b8ab8585de2382246d" id="r_ga34b1f57c75b209b8ab8585de2382246d"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="group__kernel__task.html#ga34b1f57c75b209b8ab8585de2382246d">task_set_state</a> (<a class="el" href="structtcb__t.html">tcb_t</a> *tcb, <a class="el" href="group__kernel__task.html#ga2cb84aa57ac273f4df157cfb2927322b">task_state_t</a> new_state)</td></tr>
 <tr class="memdesc:ga34b1f57c75b209b8ab8585de2382246d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Change a task's state if the transition is allowed.  <br /></td></tr>
@@ -270,7 +270,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="task_8cpp_ae2db645db5a5c695308e8f3e41ea25f7_cgraph.svg" width="100%" height="594"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="task_8cpp_ae2db645db5a5c695308e8f3e41ea25f7_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>

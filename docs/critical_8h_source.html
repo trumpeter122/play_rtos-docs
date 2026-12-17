@@ -122,21 +122,21 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('critical_8h_so
 <a href="critical_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
 <div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#pragma once</span></div>
 <div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="types_8h.html">tools/types.h</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;tools/types.h&quot;</span></div>
 <div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span></div>
 <div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span></div>
 <div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="group__kernel__sync.html#ga91f3c89d80a4973fac6bddf1d962ece5">   16</a></span><span class="preprocessor">#define CRITICAL_MSTATUS_MIE 0x8u</span></div>
 <div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span></div>
 <div class="foldopen" id="foldopen00033" data-start="{" data-end="}">
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="group__kernel__sync.html#ga6f5773b8b176c71103e6822173668f4a">   33</a></span><span class="keyword">static</span> <span class="keyword">inline</span> <a class="code hl_typedef" href="types_8h.html#a6fa5338add8bfb898086635dc01b3ff0">base_t</a> <a class="code hl_function" href="group__kernel__sync.html#ga6f5773b8b176c71103e6822173668f4a">critical_enter</a>(<span class="keywordtype">void</span>) {</div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>  <a class="code hl_typedef" href="types_8h.html#a6fa5338add8bfb898086635dc01b3ff0">base_t</a> prev;</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="group__kernel__sync.html#ga6f5773b8b176c71103e6822173668f4a">   33</a></span><span class="keyword">static</span> <span class="keyword">inline</span> base_t <a class="code hl_function" href="group__kernel__sync.html#ga6f5773b8b176c71103e6822173668f4a">critical_enter</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>  base_t prev;</div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>  __asm__ <span class="keyword">volatile</span>(<span class="stringliteral">&quot;csrrci %0, mstatus, 8&quot;</span> : <span class="stringliteral">&quot;=r&quot;</span>(prev) : : <span class="stringliteral">&quot;memory&quot;</span>);</div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>  <span class="keywordflow">return</span> prev;</div>
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>}</div>
 </div>
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span></div>
 <div class="foldopen" id="foldopen00047" data-start="{" data-end="}">
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="group__kernel__sync.html#ga03aeacdf273776d68fc5cc62eb3e679b">   47</a></span><span class="keyword">static</span> <span class="keyword">inline</span> <span class="keywordtype">void</span> <a class="code hl_function" href="group__kernel__sync.html#ga03aeacdf273776d68fc5cc62eb3e679b">critical_exit</a>(<a class="code hl_typedef" href="types_8h.html#a6fa5338add8bfb898086635dc01b3ff0">base_t</a> prev) {</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="group__kernel__sync.html#ga03aeacdf273776d68fc5cc62eb3e679b">   47</a></span><span class="keyword">static</span> <span class="keyword">inline</span> <span class="keywordtype">void</span> <a class="code hl_function" href="group__kernel__sync.html#ga03aeacdf273776d68fc5cc62eb3e679b">critical_exit</a>(base_t prev) {</div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>  __asm__ <span class="keyword">volatile</span>(<span class="stringliteral">&quot;csrs mstatus, %0&quot;</span></div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>                   :</div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>                   : <span class="stringliteral">&quot;r&quot;</span>(prev &amp; <a class="code hl_define" href="group__kernel__sync.html#ga91f3c89d80a4973fac6bddf1d962ece5">CRITICAL_MSTATUS_MIE</a>)</div>
@@ -147,8 +147,6 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('critical_8h_so
 <div class="ttc" id="agroup__kernel__sync_html_ga03aeacdf273776d68fc5cc62eb3e679b"><div class="ttname"><a href="group__kernel__sync.html#ga03aeacdf273776d68fc5cc62eb3e679b">critical_exit</a></div><div class="ttdeci">static void critical_exit(base_t prev)</div><div class="ttdoc">Leave a critical section.</div><div class="ttdef"><b>Definition</b> <a href="#l00047">critical.h:47</a></div></div>
 <div class="ttc" id="agroup__kernel__sync_html_ga6f5773b8b176c71103e6822173668f4a"><div class="ttname"><a href="group__kernel__sync.html#ga6f5773b8b176c71103e6822173668f4a">critical_enter</a></div><div class="ttdeci">static base_t critical_enter(void)</div><div class="ttdoc">Enter a critical section by disabling interrupts.</div><div class="ttdef"><b>Definition</b> <a href="#l00033">critical.h:33</a></div></div>
 <div class="ttc" id="agroup__kernel__sync_html_ga91f3c89d80a4973fac6bddf1d962ece5"><div class="ttname"><a href="group__kernel__sync.html#ga91f3c89d80a4973fac6bddf1d962ece5">CRITICAL_MSTATUS_MIE</a></div><div class="ttdeci">#define CRITICAL_MSTATUS_MIE</div><div class="ttdoc">Machine interrupt enable bit (MIE) in mstatus.</div><div class="ttdef"><b>Definition</b> <a href="#l00016">critical.h:16</a></div></div>
-<div class="ttc" id="atypes_8h_html"><div class="ttname"><a href="types_8h.html">types.h</a></div></div>
-<div class="ttc" id="atypes_8h_html_a6fa5338add8bfb898086635dc01b3ff0"><div class="ttname"><a href="types_8h.html#a6fa5338add8bfb898086635dc01b3ff0">base_t</a></div><div class="ttdeci">uint32_t base_t</div><div class="ttdef"><b>Definition</b> <a href="types_8h_source.html#l00025">types.h:25</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

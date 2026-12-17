@@ -112,8 +112,8 @@
 <!-- Node4 -->
 <g id="Node000004" class="node">
 <title>Node4</title>
-<g id="a_Node000004"><a xlink:href="types_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="120.62,-20 48.38,-20 48.38,0 120.62,0 120.62,-20"/>
+<g id="a_Node000004"><a xlink:title=" ">
+<polygon fill="#e0e0e0" stroke="#999999" points="120.62,-20 48.38,-20 48.38,0 120.62,0 120.62,-20"/>
 <text xml:space="preserve" text-anchor="middle" x="84.5" y="-6.5" font-family="Helvetica,sans-Serif" font-size="10.00">tools/types.h</text>
 </a>
 </g>

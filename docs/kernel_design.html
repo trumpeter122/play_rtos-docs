@@ -146,18 +146,18 @@ Kernel call graph. Boxes are kernel functions grouped by module; dashed boxes ar
 </div>
 <p>It only shows direct calls from C++. Some relationships do not appear and are described in the sections below:</p>
 <ul>
-<li><b>Calls from assembly.</b> The interrupt trap entry calls <span class="tt"><a class="el" href="interrupt_8cpp.html#a958edd3941702d0cad326213ff252c45">interrupt_dispatch()</a></span>, which runs the application's tick handler, which calls <a class="el" href="group__kernel__sched.html#ga0e191c376c22b3d5ca4918ffe1797094" title="Advance the system tick.">scheduler_tick()</a>.</li>
+<li><b>Calls from assembly.</b> The interrupt trap entry calls <span class="tt">interrupt_dispatch()</span>, which runs the application's tick handler, which calls <a class="el" href="group__kernel__sched.html#ga0e191c376c22b3d5ca4918ffe1797094" title="Advance the system tick.">scheduler_tick()</a>.</li>
 <li><b>Calls through function pointers.</b> A task's entry function is started by <a class="el" href="group__kernel__ctx.html#ga64f0a5ef8811aaa919e80ace7d8d8e47" title="Save the current context and resume another one.">context_switch()</a> / <a class="el" href="group__kernel__ctx.html#ga1301c7873ae705fccb09679fb33b60af" title="Resume a context without saving the current one.">context_launch()</a>, and when it returns, it continues in <span class="tt"><a class="el" href="task_8cpp.html#aa0fb77fe4f68c6d2d1f2118f0ca60b82">task_return_trap()</a></span>.</li>
 </ul>
 <h1 class="doxsection"><a class="anchor" id="kernel_usage"></a>
 Usage</h1>
 <p>Tasks are registered before the scheduler starts. After that the task set is fixed. The timer interrupt drives the tick:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &quot;<a class="code" href="scheduler_8h.html">kernel/scheduler.h</a>&quot;</span></div>
-<div class="line"><span class="preprocessor">#include &quot;<a class="code" href="interrupt_8h.html">drivers/interrupt.h</a>&quot;</span></div>
-<div class="line"><span class="preprocessor">#include &quot;<a class="code" href="cycle_8h.html">drivers/cycle.h</a>&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;drivers/interrupt.h&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;drivers/cycle.h&quot;</span></div>
 <div class="line"> </div>
 <div class="line"><span class="keyword">static</span> <a class="code hl_struct" href="structtcb__t.html">tcb_t</a>   blink_tcb;</div>
-<div class="line"><span class="keyword">alignas</span>(16) <span class="keyword">static</span> <a class="code hl_typedef" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> blink_stack[1024];</div>
+<div class="line"><span class="keyword">alignas</span>(16) <span class="keyword">static</span> uint8_t blink_stack[1024];</div>
 <div class="line"> </div>
 <div class="line"><span class="keyword">static</span> <span class="keywordtype">void</span> blink(<span class="keywordtype">void</span> *) {</div>
 <div class="line">  <span class="keywordflow">for</span> (;;) {</div>
@@ -167,36 +167,27 @@ Usage</h1>
 <div class="line">}</div>
 <div class="line"> </div>
 <div class="line"><span class="keyword">static</span> <span class="keywordtype">void</span> on_tick(<span class="keywordtype">void</span>) {</div>
-<div class="line">  <a class="code hl_function" href="cycle_8cpp.html#a853d1d5d50c3a88914c61d22c8c9a1ee">cycle_timer_ack</a>();</div>
+<div class="line">  cycle_timer_ack();</div>
 <div class="line">  <a class="code hl_function" href="group__kernel__sched.html#ga0e191c376c22b3d5ca4918ffe1797094">scheduler_tick</a>();</div>
 <div class="line">}</div>
 <div class="line"> </div>
-<div class="line"><span class="keyword">extern</span> <span class="stringliteral">&quot;C&quot;</span> <span class="keywordtype">int</span> <a class="code hl_function" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>() {</div>
-<div class="line">  <a class="code hl_function" href="cycle_8cpp.html#a7274f6c76a1bdd9cf511153d339a2a35">cycle_init</a>();</div>
+<div class="line"><span class="keyword">extern</span> <span class="stringliteral">&quot;C&quot;</span> <span class="keywordtype">int</span> main() {</div>
+<div class="line">  cycle_init();</div>
 <div class="line">  <a class="code hl_function" href="group__kernel__sched.html#ga4c11fbab4082497a7378d208d849dbbf">scheduler_add_task</a>(&amp;blink_tcb, 1, <span class="comment">/*priority*/</span> 2, blink_stack,</div>
 <div class="line">                     <span class="keyword">sizeof</span>(blink_stack), blink, <span class="keyword">nullptr</span>, <span class="comment">/*period*/</span> 10);</div>
 <div class="line"> </div>
-<div class="line">  <a class="code hl_function" href="interrupt_8cpp.html#a301f5455bec7fbbddd8b4ced7e65763f">interrupt_register</a>(<a class="code hl_enumvalue" href="interrupt__sources_8h.html#a8762bfb2cc2c459bfa1537672a4ca0a0a6483d52c758b29de41281d9b2531fa88">INT_SRC_TG0_T0</a>, on_tick);</div>
-<div class="line">  <a class="code hl_function" href="cycle_8cpp.html#a994381dacc40c496c479538f9b7d08aa">cycle_timer_set_period</a>(1000);   <span class="comment">// 1 ms tick</span></div>
+<div class="line">  interrupt_register(INT_SRC_TG0_T0, on_tick);</div>
+<div class="line">  cycle_timer_set_period(1000);   <span class="comment">// 1 ms tick</span></div>
 <div class="line">  <a class="code hl_function" href="group__kernel__sched.html#gac3343b89813d780e5cb54d5e0b013d35">scheduler_start</a>();              <span class="comment">// does not return; first task runs with</span></div>
 <div class="line">                                  <span class="comment">// interrupts enabled (MPIE = 1)</span></div>
 <div class="line">}</div>
-<div class="ttc" id="acycle_8cpp_html_a7274f6c76a1bdd9cf511153d339a2a35"><div class="ttname"><a href="cycle_8cpp.html#a7274f6c76a1bdd9cf511153d339a2a35">cycle_init</a></div><div class="ttdeci">void cycle_init(void)</div><div class="ttdef"><b>Definition</b> <a href="cycle_8cpp_source.html#l00063">cycle.cpp:63</a></div></div>
-<div class="ttc" id="acycle_8cpp_html_a853d1d5d50c3a88914c61d22c8c9a1ee"><div class="ttname"><a href="cycle_8cpp.html#a853d1d5d50c3a88914c61d22c8c9a1ee">cycle_timer_ack</a></div><div class="ttdeci">void cycle_timer_ack(void)</div><div class="ttdef"><b>Definition</b> <a href="cycle_8cpp_source.html#l00147">cycle.cpp:147</a></div></div>
-<div class="ttc" id="acycle_8cpp_html_a994381dacc40c496c479538f9b7d08aa"><div class="ttname"><a href="cycle_8cpp.html#a994381dacc40c496c479538f9b7d08aa">cycle_timer_set_period</a></div><div class="ttdeci">void cycle_timer_set_period(uint32_t period_us)</div><div class="ttdef"><b>Definition</b> <a href="cycle_8cpp_source.html#l00119">cycle.cpp:119</a></div></div>
-<div class="ttc" id="acycle_8h_html"><div class="ttname"><a href="cycle_8h.html">cycle.h</a></div></div>
 <div class="ttc" id="agroup__kernel__sched_html_ga0e191c376c22b3d5ca4918ffe1797094"><div class="ttname"><a href="group__kernel__sched.html#ga0e191c376c22b3d5ca4918ffe1797094">scheduler_tick</a></div><div class="ttdeci">void scheduler_tick(void)</div><div class="ttdoc">Advance the system tick.</div><div class="ttdef"><b>Definition</b> <a href="scheduler_8cpp_source.html#l00089">scheduler.cpp:89</a></div></div>
 <div class="ttc" id="agroup__kernel__sched_html_ga4c11fbab4082497a7378d208d849dbbf"><div class="ttname"><a href="group__kernel__sched.html#ga4c11fbab4082497a7378d208d849dbbf">scheduler_add_task</a></div><div class="ttdeci">int scheduler_add_task(tcb_t *tcb, task_id_t id, uint8_t priority, uint8_t *stack_base, base_t stack_size, task_entry_t entry, void *arg, uint32_t period_ticks)</div><div class="ttdoc">Create a task and register it with the scheduler.</div><div class="ttdef"><b>Definition</b> <a href="scheduler_8cpp_source.html#l00016">scheduler.cpp:16</a></div></div>
 <div class="ttc" id="agroup__kernel__sched_html_ga556d7aae9dbbc1b0600af8000450430d"><div class="ttname"><a href="group__kernel__sched.html#ga556d7aae9dbbc1b0600af8000450430d">scheduler_wait_period</a></div><div class="ttdeci">void scheduler_wait_period(void)</div><div class="ttdoc">Block the calling periodic task until its next release.</div><div class="ttdef"><b>Definition</b> <a href="scheduler_8cpp_source.html#l00124">scheduler.cpp:124</a></div></div>
 <div class="ttc" id="agroup__kernel__sched_html_gac3343b89813d780e5cb54d5e0b013d35"><div class="ttname"><a href="group__kernel__sched.html#gac3343b89813d780e5cb54d5e0b013d35">scheduler_start</a></div><div class="ttdeci">void scheduler_start(void)</div><div class="ttdoc">Start multitasking.</div><div class="ttdef"><b>Definition</b> <a href="scheduler_8cpp_source.html#l00056">scheduler.cpp:56</a></div></div>
-<div class="ttc" id="ainterrupt_8cpp_html_a301f5455bec7fbbddd8b4ced7e65763f"><div class="ttname"><a href="interrupt_8cpp.html#a301f5455bec7fbbddd8b4ced7e65763f">interrupt_register</a></div><div class="ttdeci">int interrupt_register(int_src_t source, interrupt_handler_t handler)</div><div class="ttdef"><b>Definition</b> <a href="interrupt_8cpp_source.html#l00091">interrupt.cpp:91</a></div></div>
-<div class="ttc" id="ainterrupt_8h_html"><div class="ttname"><a href="interrupt_8h.html">interrupt.h</a></div></div>
-<div class="ttc" id="ainterrupt__sources_8h_html_a8762bfb2cc2c459bfa1537672a4ca0a0a6483d52c758b29de41281d9b2531fa88"><div class="ttname"><a href="interrupt__sources_8h.html#a8762bfb2cc2c459bfa1537672a4ca0a0a6483d52c758b29de41281d9b2531fa88">INT_SRC_TG0_T0</a></div><div class="ttdeci">@ INT_SRC_TG0_T0</div><div class="ttdef"><b>Definition</b> <a href="interrupt__sources_8h_source.html#l00063">interrupt_sources.h:63</a></div></div>
-<div class="ttc" id="amain_8cpp_html_ae66f6b31b5ad750f1fe042a706a4e3d4"><div class="ttname"><a href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a></div><div class="ttdeci">int main()</div><div class="ttdef"><b>Definition</b> <a href="main_8cpp_source.html#l00029">main.cpp:29</a></div></div>
 <div class="ttc" id="ascheduler_8h_html"><div class="ttname"><a href="scheduler_8h.html">scheduler.h</a></div><div class="ttdoc">Fixed-priority preemptive scheduler.</div></div>
 <div class="ttc" id="astructtcb__t_html"><div class="ttname"><a href="structtcb__t.html">tcb_t</a></div><div class="ttdoc">Task control block (TCB).</div><div class="ttdef"><b>Definition</b> <a href="task_8h_source.html#l00099">task.h:99</a></div></div>
-<div class="ttc" id="atypes_8h_html_aba7bc1797add20fe3efdf37ced1182c5"><div class="ttname"><a href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></div><div class="ttdeci">unsigned char uint8_t</div><div class="ttdef"><b>Definition</b> <a href="types_8h_source.html#l00012">types.h:12</a></div></div>
-</div><!-- fragment --><dl class="section note"><dt>Note</dt><dd>Interrupts are enabled globally at boot (<span class="tt"><a class="el" href="interrupt_8cpp.html#aae3db3a98d70c22944d98e61fa398938">interrupt_init()</a></span>), so the tick may fire before <a class="el" href="group__kernel__sched.html#gac3343b89813d780e5cb54d5e0b013d35" title="Start multitasking.">scheduler_start()</a>. <a class="el" href="group__kernel__sched.html#ga0e191c376c22b3d5ca4918ffe1797094" title="Advance the system tick.">scheduler_tick()</a> ignores such ticks because there is no current task yet, and <a class="el" href="group__kernel__sched.html#gac3343b89813d780e5cb54d5e0b013d35" title="Start multitasking.">scheduler_start()</a> disables interrupts while it sets up the idle task and launches the first task. The tick count therefore starts at 0 with the first task.</dd></dl>
+</div><!-- fragment --><dl class="section note"><dt>Note</dt><dd>Interrupts are enabled globally at boot (<span class="tt">interrupt_init()</span>), so the tick may fire before <a class="el" href="group__kernel__sched.html#gac3343b89813d780e5cb54d5e0b013d35" title="Start multitasking.">scheduler_start()</a>. <a class="el" href="group__kernel__sched.html#ga0e191c376c22b3d5ca4918ffe1797094" title="Advance the system tick.">scheduler_tick()</a> ignores such ticks because there is no current task yet, and <a class="el" href="group__kernel__sched.html#gac3343b89813d780e5cb54d5e0b013d35" title="Start multitasking.">scheduler_start()</a> disables interrupts while it sets up the idle task and launches the first task. The tick count therefore starts at 0 with the first task.</dd></dl>
 <h1 class="doxsection"><a class="anchor" id="kernel_tasks"></a>
 Tasks</h1>
 <p>Each task is described by a <a class="el" href="structtcb__t.html" title="Task control block (TCB).">tcb_t</a>. The TCB holds:</p>
@@ -281,7 +272,7 @@ Scheduling points</h2>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md6"></a>
 Ticks and time</h2>
 <p>The application calls <a class="el" href="group__kernel__sched.html#ga0e191c376c22b3d5ca4918ffe1797094" title="Advance the system tick.">scheduler_tick()</a> from a periodic timer interrupt. The tick period is the kernel's time unit. A task that waits for a tick stores the tick in <a class="el" href="structtcb__t.html#a6f737e1d7b5ac4fe94d826d31a713a44" title="Tick at which a blocked task becomes ready again: now + ticks for scheduler_delay(),...">tcb_t::wake_tick</a> and sets <a class="el" href="structtcb__t.html#a7d74056621778400518973a48863a3f4" title="Non-zero if scheduler_tick() should wake the task at wake_tick.">tcb_t::wake_on_tick</a>. On each tick, blocked tasks whose wake-up tick has been reached become ready, and then a reschedule happens. Because of this, a newly released higher-priority task preempts the running task at the tick. Tasks blocked on a semaphore have <span class="tt">wake_on_tick</span> cleared, so the tick never wakes them.</p>
-<p>The tick counter is 32 bits wide. Wake-up ticks are compared through the signed difference <span class="tt">(<a class="el" href="types_8h.html#a0d2e949ab6a1bb62f1b295cc79bc1f60">int32_t</a>)(now - wake_tick) &gt;= 0</span>, so waits keep working when the counter wraps around, as long as no wait is longer than 2^31 ticks.</p>
+<p>The tick counter is 32 bits wide. Wake-up ticks are compared through the signed difference <span class="tt">(int32_t)(now - wake_tick) &gt;= 0</span>, so waits keep working when the counter wraps around, as long as no wait is longer than 2^31 ticks.</p>
 <ul>
 <li><b>Delays.</b> <a class="el" href="group__kernel__sched.html#ga0c1f06be3fbad5b0da633c8028ea439c" title="Block the calling task for a number of ticks.">scheduler_delay()</a> blocks the task until tick <span class="tt">now + ticks</span>. The resolution is one tick.</li>
 <li><b>Periodic tasks.</b> A task created with a non-zero <span class="tt">period_ticks</span> calls <a class="el" href="group__kernel__sched.html#ga556d7aae9dbbc1b0600af8000450430d" title="Block the calling periodic task until its next release.">scheduler_wait_period()</a> at the end of each job. Each call advances <a class="el" href="structtcb__t.html#a7abbe52ba8c4567cc75687abfb0e3940" title="Nominal release tick of the task&#39;s current (or next) job.">tcb_t::next_release_tick</a> by exactly one period, so releases happen at ticks 0, P, 2P, … no matter how long each job takes.</li>
@@ -314,7 +305,7 @@ Switch sequence</h2>
 <li><span class="tt">from-&gt;context = sp</span>, then <span class="tt">sp = to-&gt;context</span>.</li>
 <li><span class="tt">_context_restore</span>: load <span class="tt">mepc</span> and <span class="tt">mstatus</span>, pop all registers, then <span class="tt">mret</span>.</li>
 </ol>
-<p><a class="el" href="group__kernel__ctx.html#ga1301c7873ae705fccb09679fb33b60af" title="Resume a context without saving the current one.">context_launch()</a> performs only step 4. It starts the first task from <span class="tt"><a class="el" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main()</a></span>, whose context is thrown away.</p>
+<p><a class="el" href="group__kernel__ctx.html#ga1301c7873ae705fccb09679fb33b60af" title="Resume a context without saving the current one.">context_launch()</a> performs only step 4. It starts the first task from <span class="tt">main()</span>, whose context is thrown away.</p>
 <h2 class="doxsection"><a class="anchor" id="kernel_isr_switch"></a>
 Switching from an interrupt</h2>
 <p>A tick can preempt a task while that task is inside the timer interrupt handler. In that case <a class="el" href="group__kernel__task.html#gad329b7954092592c9838fe0be648103c" title="Switch the CPU from one task to another.">task_switch()</a> runs within the ISR:</p>
@@ -368,7 +359,7 @@ Exporting a trace</h2>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><span class="tt">tick_count</span>  </td><td class="markdownTableBodyNone">Tick at which the event was recorded  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><span class="tt">time_stamp</span>  </td><td class="markdownTableBodyNone">Microseconds since the first record, from the cycle counter (wrap-around of the 32-bit counter is handled)  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt">time_stamp</span>  </td><td class="markdownTableBodyNone">Microseconds since the first record. Within a tick it comes from the cycle counter (wrap-around of the 32-bit counter is handled); at every tick-interrupt record it is re-anchored to tick x tick period (<span class="tt">--tick-us</span>, default 10000), because the cycle counter stops while the idle task waits in <span class="tt">wfi</span>  </td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><span class="tt">task_id</span>  </td><td class="markdownTableBodyNone">Task the event refers to  </td></tr>
 <tr class="markdownTableRowOdd">

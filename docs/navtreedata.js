@@ -26,12 +26,6 @@ var NAVTREE =
 [
   [ "play_rtos", "index.html", [
     [ "Documentation map", "index.html#autotoc_md0", null ],
-    [ "Architecture", "architecture.html", [
-      [ "Boot flow", "architecture.html#arch_boot", null ],
-      [ "Memory layout", "architecture.html#arch_memory", null ],
-      [ "Module overview", "architecture.html#arch_modules", null ],
-      [ "Interrupt handling", "architecture.html#arch_interrupts", null ]
-    ] ],
     [ "Kernel design", "kernel_design.html", [
       [ "Call graph", "kernel_design.html#kernel_callgraph", null ],
       [ "Usage", "kernel_design.html#kernel_usage", null ],
@@ -64,17 +58,13 @@ var NAVTREE =
       [ "Class Index", "classes.html", null ],
       [ "Class Members", "functions.html", [
         [ "All", "functions.html", null ],
-        [ "Functions", "functions_func.html", null ],
-        [ "Variables", "functions_vars.html", null ],
-        [ "Enumerations", "functions_enum.html", null ],
-        [ "Enumerator", "functions_eval.html", null ],
-        [ "Related Symbols", "functions_rela.html", null ]
+        [ "Variables", "functions_vars.html", null ]
       ] ]
     ] ],
     [ "Files", "files.html", [
       [ "File List", "files.html", "files_dup" ],
       [ "File Members", "globals.html", [
-        [ "All", "globals.html", "globals_dup" ],
+        [ "All", "globals.html", null ],
         [ "Functions", "globals_func.html", null ],
         [ "Variables", "globals_vars.html", null ],
         [ "Typedefs", "globals_type.html", null ],
@@ -88,9 +78,7 @@ var NAVTREE =
 
 var NAVTREEINDEX =
 [
-"annotated.html",
-"group__kernel__trace.html#ggab02e9e69539d60297cedb38c2193a453aa4f8aa01ca65267246656cd99dbd026a",
-"task_8cpp.html#aa0fb77fe4f68c6d2d1f2118f0ca60b82"
+"annotated.html"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

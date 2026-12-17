@@ -1,9 +1,0 @@
-<map id="timer_handler" name="timer_handler">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,105,57"/>
-<area shape="rect" id="Node000002" href="$cycle_8cpp.html#a853d1d5d50c3a88914c61d22c8c9a1ee" title=" " alt="" coords="153,31,269,57"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,41,140,43,135,45,106,47"/>
-<area shape="rect" id="Node000003" href="$cycle_8cpp.html#a9f08241d9072f88ca8d6b3907659277f" title=" " alt="" coords="318,5,390,32"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="269,31,306,27,300,28,270,36"/>
-<area shape="rect" id="Node000004" href="$cycle_8cpp.html#a1883b06b41aed550fe6d6c85108d34b6" title=" " alt="" coords="317,56,391,83"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="270,52,304,60,299,60,269,57"/>
-</map>

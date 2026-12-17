@@ -149,7 +149,7 @@ Macros</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
-<tr class="memitem:gab2f530464b1ed4c810e5e4b2bb2a2bbe" id="r_gab2f530464b1ed4c810e5e4b2bb2a2bbe"><td class="memItemLeft">typedef <a class="el" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a>&#160;</td><td class="memItemRight"><a class="el" href="#gab2f530464b1ed4c810e5e4b2bb2a2bbe">task_id_t</a></td></tr>
+<tr class="memitem:gab2f530464b1ed4c810e5e4b2bb2a2bbe" id="r_gab2f530464b1ed4c810e5e4b2bb2a2bbe"><td class="memItemLeft">typedef uint8_t&#160;</td><td class="memItemRight"><a class="el" href="#gab2f530464b1ed4c810e5e4b2bb2a2bbe">task_id_t</a></td></tr>
 <tr class="memdesc:gab2f530464b1ed4c810e5e4b2bb2a2bbe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Task identifier.  <br /></td></tr>
 <tr class="memitem:ga5a9f334b67446b332a8656e8a57cb9bc" id="r_ga5a9f334b67446b332a8656e8a57cb9bc"><td class="memItemLeft">typedef void(*&#160;</td><td class="memItemRight"><a class="el" href="#ga5a9f334b67446b332a8656e8a57cb9bc">task_entry_t</a>) (void *arg)</td></tr>
 <tr class="memdesc:ga5a9f334b67446b332a8656e8a57cb9bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Task entry function.  <br /></td></tr>
@@ -165,13 +165,13 @@ Enumerations</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:gacaeb48eaae926173653e0948454b21a5" id="r_gacaeb48eaae926173653e0948454b21a5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#gacaeb48eaae926173653e0948454b21a5">task_stack_init</a> (<a class="el" href="structtcb__t.html">tcb_t</a> *tcb, <a class="el" href="#gab2f530464b1ed4c810e5e4b2bb2a2bbe">task_id_t</a> id, <a class="el" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> priority, <a class="el" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *stack_base, <a class="el" href="types_8h.html#a6fa5338add8bfb898086635dc01b3ff0">base_t</a> stack_size, <a class="el" href="#ga5a9f334b67446b332a8656e8a57cb9bc">task_entry_t</a> entry, void *arg, <a class="el" href="types_8h.html#a06896e8c53f721507066c079052171f8">uint32_t</a> period_ticks)</td></tr>
+<tr class="memitem:gacaeb48eaae926173653e0948454b21a5" id="r_gacaeb48eaae926173653e0948454b21a5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#gacaeb48eaae926173653e0948454b21a5">task_stack_init</a> (<a class="el" href="structtcb__t.html">tcb_t</a> *tcb, <a class="el" href="#gab2f530464b1ed4c810e5e4b2bb2a2bbe">task_id_t</a> id, uint8_t priority, uint8_t *stack_base, base_t stack_size, <a class="el" href="#ga5a9f334b67446b332a8656e8a57cb9bc">task_entry_t</a> entry, void *arg, uint32_t period_ticks)</td></tr>
 <tr class="memdesc:gacaeb48eaae926173653e0948454b21a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize a TCB and build the task's initial stack frame.  <br /></td></tr>
 <tr class="memitem:ga148a5c2247933334549054259f666bbd" id="r_ga148a5c2247933334549054259f666bbd"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ga148a5c2247933334549054259f666bbd">task_stack_guard_ok</a> (const <a class="el" href="structtcb__t.html">tcb_t</a> *tcb)</td></tr>
 <tr class="memdesc:ga148a5c2247933334549054259f666bbd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check whether a task's stack guard words are intact.  <br /></td></tr>
 <tr class="memitem:ga870b20e686fb8be8620b8f2ebb40df9c" id="r_ga870b20e686fb8be8620b8f2ebb40df9c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga870b20e686fb8be8620b8f2ebb40df9c">task_lifecycle_lock</a> (void)</td></tr>
 <tr class="memdesc:ga870b20e686fb8be8620b8f2ebb40df9c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Forbid further task creation.  <br /></td></tr>
-<tr class="memitem:gab0854bcdaad31c0850be30b26cb5759a" id="r_gab0854bcdaad31c0850be30b26cb5759a"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#gab0854bcdaad31c0850be30b26cb5759a">task_create</a> (<a class="el" href="structtcb__t.html">tcb_t</a> *tcb, <a class="el" href="#gab2f530464b1ed4c810e5e4b2bb2a2bbe">task_id_t</a> id, <a class="el" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> priority, <a class="el" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *stack_base, <a class="el" href="types_8h.html#a6fa5338add8bfb898086635dc01b3ff0">base_t</a> stack_size, <a class="el" href="#ga5a9f334b67446b332a8656e8a57cb9bc">task_entry_t</a> entry, void *arg, <a class="el" href="types_8h.html#a06896e8c53f721507066c079052171f8">uint32_t</a> period_ticks)</td></tr>
+<tr class="memitem:gab0854bcdaad31c0850be30b26cb5759a" id="r_gab0854bcdaad31c0850be30b26cb5759a"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#gab0854bcdaad31c0850be30b26cb5759a">task_create</a> (<a class="el" href="structtcb__t.html">tcb_t</a> *tcb, <a class="el" href="#gab2f530464b1ed4c810e5e4b2bb2a2bbe">task_id_t</a> id, uint8_t priority, uint8_t *stack_base, base_t stack_size, <a class="el" href="#ga5a9f334b67446b332a8656e8a57cb9bc">task_entry_t</a> entry, void *arg, uint32_t period_ticks)</td></tr>
 <tr class="memdesc:gab0854bcdaad31c0850be30b26cb5759a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a task.  <br /></td></tr>
 <tr class="memitem:ga34b1f57c75b209b8ab8585de2382246d" id="r_ga34b1f57c75b209b8ab8585de2382246d"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ga34b1f57c75b209b8ab8585de2382246d">task_set_state</a> (<a class="el" href="structtcb__t.html">tcb_t</a> *tcb, <a class="el" href="#ga2cb84aa57ac273f4df157cfb2927322b">task_state_t</a> new_state)</td></tr>
 <tr class="memdesc:ga34b1f57c75b209b8ab8585de2382246d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Change a task's state if the transition is allowed.  <br /></td></tr>
@@ -262,7 +262,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">typedef <a class="el" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> <a class="el" href="#gab2f530464b1ed4c810e5e4b2bb2a2bbe">task_id_t</a></td>
+          <td class="memname">typedef uint8_t <a class="el" href="#gab2f530464b1ed4c810e5e4b2bb2a2bbe">task_id_t</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -338,17 +338,17 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>priority</em></span>, </td>
+          <td class="paramtype">uint8_t</td>          <td class="paramname"><span class="paramname"><em>priority</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *</td>          <td class="paramname"><span class="paramname"><em>stack_base</em></span>, </td>
+          <td class="paramtype">uint8_t *</td>          <td class="paramname"><span class="paramname"><em>stack_base</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="types_8h.html#a6fa5338add8bfb898086635dc01b3ff0">base_t</a></td>          <td class="paramname"><span class="paramname"><em>stack_size</em></span>, </td>
+          <td class="paramtype">base_t</td>          <td class="paramname"><span class="paramname"><em>stack_size</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -363,7 +363,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="types_8h.html#a06896e8c53f721507066c079052171f8">uint32_t</a></td>          <td class="paramname"><span class="paramname"><em>period_ticks</em></span>&#160;)</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>period_ticks</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -472,7 +472,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__kernel__task_gabfbeea54b2fbf7102482ab0c80aa023c_cgraph.svg" width="100%" height="594"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__kernel__task_gabfbeea54b2fbf7102482ab0c80aa023c_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -529,7 +529,7 @@ Here is the caller graph for this function:</div>
 
 <p>Start running the first task. </p>
 <p>Does not return.</p>
-<p>Makes <code class="param">to</code> the current task and restores its context with <a class="el" href="group__kernel__ctx.html#ga1301c7873ae705fccb09679fb33b60af" title="Resume a context without saving the current one.">context_launch()</a>. The caller's context (e.g. <span class="tt"><a class="el" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main()</a></span>) is discarded.</p>
+<p>Makes <code class="param">to</code> the current task and restores its context with <a class="el" href="group__kernel__ctx.html#ga1301c7873ae705fccb09679fb33b60af" title="Resume a context without saving the current one.">context_launch()</a>. The caller's context (e.g. <span class="tt">main()</span>) is discarded.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">to</td><td>The task to run. </td></tr>
@@ -685,17 +685,17 @@ Here is the caller graph for this function:</div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a></td>          <td class="paramname"><span class="paramname"><em>priority</em></span>, </td>
+          <td class="paramtype">uint8_t</td>          <td class="paramname"><span class="paramname"><em>priority</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> *</td>          <td class="paramname"><span class="paramname"><em>stack_base</em></span>, </td>
+          <td class="paramtype">uint8_t *</td>          <td class="paramname"><span class="paramname"><em>stack_base</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="types_8h.html#a6fa5338add8bfb898086635dc01b3ff0">base_t</a></td>          <td class="paramname"><span class="paramname"><em>stack_size</em></span>, </td>
+          <td class="paramtype">base_t</td>          <td class="paramname"><span class="paramname"><em>stack_size</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -710,7 +710,7 @@ Here is the caller graph for this function:</div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="types_8h.html#a06896e8c53f721507066c079052171f8">uint32_t</a></td>          <td class="paramname"><span class="paramname"><em>period_ticks</em></span>&#160;)</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>period_ticks</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -778,13 +778,13 @@ Here is the caller graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="task_8cpp_source.html#l00122">122</a> of file <a class="el" href="task_8cpp_source.html">task.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="task_8h_source.html#l00104">tcb_t::context</a>, <a class="el" href="group__kernel__ctx.html#ga64f0a5ef8811aaa919e80ace7d8d8e47">context_switch()</a>, <a class="el" href="task_8cpp_source.html#l00118">g_current_task</a>, and <a class="el" href="interrupt_8cpp_source.html#l00057">interrupt_swap_in_isr()</a>.</p>
+<p class="reference">References <a class="el" href="task_8h_source.html#l00104">tcb_t::context</a>, <a class="el" href="group__kernel__ctx.html#ga64f0a5ef8811aaa919e80ace7d8d8e47">context_switch()</a>, and <a class="el" href="task_8cpp_source.html#l00118">g_current_task</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="scheduler_8cpp_source.html#l00069">scheduler_reschedule()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__kernel__task_gad329b7954092592c9838fe0be648103c_cgraph.svg" width="295" height="88"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__kernel__task_gad329b7954092592c9838fe0be648103c_cgraph.svg" width="260" height="38"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>

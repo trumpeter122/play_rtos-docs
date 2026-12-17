@@ -121,19 +121,19 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('semaphore_8cpp
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="semaphore_8h_source.html">semaphore.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="critical_8h_source.html">critical.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="interrupt_8h_source.html">drivers/interrupt.h</a>&quot;</code><br />
+<code>#include &quot;drivers/interrupt.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="scheduler_8h_source.html">scheduler.h</a>&quot;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for semaphore.cpp:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="semaphore_8cpp__incl.svg" width="458" height="262"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="semaphore_8cpp__incl.svg" width="382" height="262"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div>
 <p><a href="semaphore_8cpp_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:ga32c201cda808dbdcf0879a07c4cfcf93" id="r_ga32c201cda808dbdcf0879a07c4cfcf93"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__kernel__sync.html#ga32c201cda808dbdcf0879a07c4cfcf93">sem_init</a> (<a class="el" href="structsem__t.html">sem_t</a> *sem, <a class="el" href="types_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> initial_token)</td></tr>
+<tr class="memitem:ga32c201cda808dbdcf0879a07c4cfcf93" id="r_ga32c201cda808dbdcf0879a07c4cfcf93"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__kernel__sync.html#ga32c201cda808dbdcf0879a07c4cfcf93">sem_init</a> (<a class="el" href="structsem__t.html">sem_t</a> *sem, uint8_t initial_token)</td></tr>
 <tr class="memdesc:ga32c201cda808dbdcf0879a07c4cfcf93"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize a semaphore.  <br /></td></tr>
 <tr class="memitem:gaba3586ba5d75f82071f18b1b4e3b61f2" id="r_gaba3586ba5d75f82071f18b1b4e3b61f2"><td class="memItemLeft"><a class="el" href="group__kernel__sync.html#ga0338e2752f69af99c4a17ee7136be4b9">sem_result_t</a>&#160;</td><td class="memItemRight"><a class="el" href="group__kernel__sync.html#gaba3586ba5d75f82071f18b1b4e3b61f2">sem_take</a> (<a class="el" href="structsem__t.html">sem_t</a> *sem)</td></tr>
 <tr class="memdesc:gaba3586ba5d75f82071f18b1b4e3b61f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Take the semaphore, blocking the calling task until it is available.  <br /></td></tr>

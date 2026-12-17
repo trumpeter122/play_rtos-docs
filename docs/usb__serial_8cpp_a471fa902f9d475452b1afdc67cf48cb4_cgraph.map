@@ -1,9 +1,0 @@
-<map id="wait_for_host_once" name="wait_for_host_once">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,56,140,83"/>
-<area shape="rect" id="Node000002" href="$usb__serial_8cpp.html#a9f08241d9072f88ca8d6b3907659277f" title=" " alt="" coords="189,5,260,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="114,53,177,34,173,37,116,58"/>
-<area shape="rect" id="Node000003" href="$usb__serial_8cpp.html#a1883b06b41aed550fe6d6c85108d34b6" title=" " alt="" coords="188,56,262,83"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="140,67,175,69,170,70,140,72"/>
-<area shape="rect" id="Node000004" href="$usb__serial_8cpp.html#aba81f57e3db1ba58c60004bce7994b1e" title=" " alt="" coords="202,107,248,133"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="116,81,190,107,185,109,115,86"/>
-</map>

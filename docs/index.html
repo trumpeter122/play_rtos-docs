@@ -121,21 +121,17 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html',''
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="mainpage"></a></p>
 <p>A bare-metal RTOS for the ESP32-C6 (RISC-V RV32IMAC), running entirely from internal SRAM without ESP-IDF.</p>
-<blockquote class="doxtable">
-<p><b>TODO:</b> one-paragraph summary of the project's goals and scope. </p>
-</blockquote>
+<p>The project implements a small preemptive real-time kernel on top of the course's bare-metal template: statically allocated tasks with their own stacks, fixed-priority preemptive scheduling driven by a periodic system tick, periodic releases on an absolute time grid with a skip-and-report overrun policy, task delays, binary semaphores with FIFO handoff, and a bounded runtime trace that is exported as CSV and drawn as a schedule diagram. The scope is a single core in machine mode with no dynamic memory in the kernel; the boot code, linker script, drivers and output tools come from the template.</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md0"></a>
 Documentation map</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Page  </th><th class="markdownTableHeadNone">Contents  </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><a class="el" href="architecture.html" title="Architecture">Architecture</a>  </td><td class="markdownTableBodyNone">Boot flow, memory layout, module overview  </td></tr>
-<tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><a class="el" href="kernel_design.html" title="Kernel design">Kernel design</a>  </td><td class="markdownTableBodyNone">Tasks, scheduler, context switch, synchronization  </td></tr>
 </table>
-<p>The <b>API reference</b> (Topics / Files / Data Structures in the sidebar) is generated from comments in <span class="tt">src/</span> and <span class="tt">boot/</span>.</p>
-<p>Building, flashing and the quick start are covered in the project <span class="tt">README.md</span>. </p>
+<p>The <b>API reference</b> (Topics / Files / Data Structures in the sidebar) is generated from the comments in <span class="tt">src/kernel/</span>.</p>
+<p>Building, flashing, the demonstration workload and the correctness tests are covered in the project <span class="tt">README.md</span>. </p>
 </div></div><!-- PageDoc -->
 <a href="doxygen_crawl.html"></a>
 </div><!-- contents -->

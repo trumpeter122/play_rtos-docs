@@ -1,23 +1,20 @@
 <map id="src/kernel/trace.cpp" name="src/kernel/trace.cpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="126,5,263,32"/>
-<area shape="rect" id="Node000002" href="$trace_8h.html" title="In&#45;memory event trace of scheduling decisions." alt="" coords="5,155,67,181"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="124,26,97,33,68,44,41,60,20,81,14,95,14,110,23,141,18,141,8,111,9,94,15,79,38,56,65,39,95,28,128,23"/>
-<area shape="rect" id="Node000004" href="$critical_8h.html" title="Critical sections by masking interrupts." alt="" coords="364,155,434,181"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="263,21,296,28,330,39,361,55,387,78,396,92,401,108,404,140,399,138,396,109,391,95,383,82,358,59,327,44,295,33,264,27"/>
-<area shape="rect" id="Node000005" href="$cycle_8h.html" title=" " alt="" coords="142,80,248,107"/>
-<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="196,30,197,65,192,64,194,35"/>
-<area shape="rect" id="Node000007" href="$scheduler_8h.html" title="Fixed&#45;priority preemptive scheduler." alt="" coords="30,80,117,107"/>
-<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="172,35,109,74,106,70,175,30"/>
-<area shape="rect" id="Node000009" href="$output_8h.html" title=" " alt="" coords="272,80,373,107"/>
-<area shape="poly" id="edge11_Node000001_Node000009" title=" " alt="" coords="217,30,290,71,285,73,217,35"/>
-<area shape="rect" id="Node000003" href="$types_8h.html" title=" " alt="" coords="164,229,260,256"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="67,179,169,221,165,225,66,184"/>
-<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="369,181,260,226,258,221,364,182"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="173,155,238,181"/>
-<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="198,105,204,140,199,139,195,110"/>
-<area shape="poly" id="edge10_Node000007_Node000002" title=" " alt="" coords="66,110,52,142,47,140,68,105"/>
-<area shape="rect" id="Node000008" href="$task_8h.html" title="Task control blocks, task stacks and the task state machine." alt="" coords="91,155,149,181"/>
-<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="82,105,106,141,101,142,81,110"/>
-<area shape="poly" id="edge9_Node000008_Node000003" title=" " alt="" coords="137,179,187,219,182,220,135,184"/>
-<area shape="poly" id="edge12_Node000009_Node000003" title=" " alt="" coords="316,107,232,219,229,215,311,108"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="70,5,206,32"/>
+<area shape="rect" id="Node000002" href="$trace_8h.html" title="In&#45;memory event trace of scheduling decisions." alt="" coords="122,155,183,181"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="115,35,99,49,82,66,72,86,72,96,75,105,91,127,114,146,109,147,88,131,70,108,67,96,67,84,78,63,96,45,118,30"/>
+<area shape="rect" id="Node000004" href="$critical_8h.html" title="Critical sections by masking interrupts." alt="" coords="5,155,76,181"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="114,35,90,55,65,81,52,111,46,140,40,139,47,109,61,79,86,51,117,30"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="85,80,191,107"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="139,30,140,65,135,64,137,35"/>
+<area shape="rect" id="Node000006" href="$scheduler_8h.html" title="Fixed&#45;priority preemptive scheduler." alt="" coords="216,80,303,107"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="159,30,227,71,222,73,159,35"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="326,80,427,107"/>
+<area shape="poly" id="edge10_Node000001_Node000008" title=" " alt="" coords="179,30,322,74,318,76,179,35"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="104,229,201,256"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="154,180,155,215,150,212,151,184"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="61,179,123,219,118,222,59,184"/>
+<area shape="poly" id="edge9_Node000006_Node000002" title=" " alt="" coords="243,106,185,148,182,143,238,109"/>
+<area shape="rect" id="Node000007" href="$task_8h.html" title="Task control blocks, task stacks and the task state machine." alt="" coords="218,155,276,181"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="259,105,254,141,249,138,255,109"/>
+<area shape="poly" id="edge8_Node000007_Node000003" title=" " alt="" coords="233,181,182,222,180,217,228,183"/>
 </map>

@@ -1,7 +1,0 @@
-<map id="gpio_get" name="gpio_get">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,76,57"/>
-<area shape="rect" id="Node000002" href="$gpio_8cpp.html#a826d8ba4353667d82d9b7774828259d4" title=" " alt="" coords="124,5,196,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="75,34,111,28,106,31,77,39"/>
-<area shape="rect" id="Node000003" href="$gpio_8cpp.html#a9f08241d9072f88ca8d6b3907659277f" title=" " alt="" coords="124,56,196,83"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="76,49,111,58,106,59,76,54"/>
-</map>

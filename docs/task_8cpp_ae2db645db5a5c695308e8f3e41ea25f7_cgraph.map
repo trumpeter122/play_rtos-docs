@@ -1,33 +1,29 @@
 <map id="task_terminate_and_yield" name="task_terminate_and_yield">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,175,141,217"/>
-<area shape="rect" id="Node000002" href="$group__kernel__sync.html#ga6f5773b8b176c71103e6822173668f4a" title="Enter a critical section by disabling interrupts." alt="" coords="612,5,707,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,172,151,136,219,93,298,51,383,20,439,9,496,5,599,10,594,12,496,11,440,15,385,25,300,56,221,97,154,140,104,176"/>
-<area shape="rect" id="Node000003" href="$group__kernel__sched.html#gadf725ebd3414f15da4694c553da1fd62" title="Run the highest&#45;priority ready task." alt="" coords="189,183,336,209"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="140,194,175,195,171,197,142,198"/>
-<area shape="rect" id="Node000008" href="$group__kernel__task.html#ga34b1f57c75b209b8ab8585de2382246d" title="Change a task&#39;s state if the transition is allowed." alt="" coords="408,360,515,387"/>
-<area shape="poly" id="edge17_Node000001_Node000008" title=" " alt="" coords="115,215,235,277,385,346,404,355,398,354,383,350,233,282,114,221"/>
-<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="269,180,312,121,344,87,383,59,436,37,493,23,548,16,599,16,594,18,548,22,494,28,438,42,385,64,348,91,316,124,274,184"/>
-<area shape="rect" id="Node000004" href="$group__kernel__sync.html#ga03aeacdf273776d68fc5cc62eb3e679b" title="Leave a critical section." alt="" coords="616,56,703,83"/>
-<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="273,180,317,135,348,111,383,92,439,75,497,65,552,62,603,64,598,66,552,67,497,71,440,80,385,97,351,116,321,139,277,184"/>
-<area shape="rect" id="Node000005" href="$scheduler_8cpp.html#a38f6887f24d8f66cb4fa18ca342e192c" title=" " alt="" coords="384,157,539,184"/>
-<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="336,184,371,182,366,183,337,189"/>
-<area shape="rect" id="Node000006" href="$scheduler_8cpp.html#aaf7dbaa628da53b131cfe008fb72b06b" title=" " alt="" coords="386,208,537,235"/>
-<area shape="poly" id="edge6_Node000003_Node000006" title=" " alt="" coords="336,203,374,209,368,210,337,208"/>
-<area shape="rect" id="Node000007" href="$group__kernel__task.html#gaba7b47d16137c23fe6ef77263d20d230" title="Get the currently running task." alt="" coords="415,259,508,285"/>
-<area shape="poly" id="edge7_Node000003_Node000007" title=" " alt="" coords="295,207,385,244,405,253,400,253,383,249,294,212"/>
-<area shape="poly" id="edge8_Node000003_Node000008" title=" " alt="" coords="274,207,329,283,360,321,386,346,396,355,391,353,382,350,356,325,325,286,272,212"/>
-<area shape="rect" id="Node000009" href="$group__kernel__task.html#gad329b7954092592c9838fe0be648103c" title="Switch the CPU from one task to another." alt="" coords="416,309,507,336"/>
-<area shape="poly" id="edge9_Node000003_Node000009" title=" " alt="" coords="277,207,323,250,353,274,385,295,404,306,399,305,383,300,350,278,320,254,276,212"/>
-<area shape="rect" id="Node000012" href="$group__kernel__trace.html#gafb93f5adf8c60b90782f6bb6b9de6082" title="Record an event." alt="" coords="415,107,508,133"/>
-<area shape="poly" id="edge12_Node000003_Node000012" title=" " alt="" coords="293,180,383,143,405,138,400,140,385,148,296,185"/>
-<area shape="rect" id="Node000010" href="$group__kernel__ctx.html#ga64f0a5ef8811aaa919e80ace7d8d8e47" title="Save the current context and resume another one." alt="" coords="605,284,714,311"/>
-<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="507,314,592,306,587,307,508,319"/>
-<area shape="rect" id="Node000011" href="$interrupt_8cpp.html#a499790595e53f7655d307abee58de692" title=" " alt="" coords="587,335,732,361"/>
-<area shape="poly" id="edge11_Node000009_Node000011" title=" " alt="" coords="508,326,574,337,569,337,508,331"/>
-<area shape="poly" id="edge13_Node000012_Node000002" title=" " alt="" coords="482,104,528,74,586,42,603,37,599,39,589,46,531,78,484,108"/>
-<area shape="poly" id="edge14_Node000012_Node000004" title=" " alt="" coords="508,106,603,83,598,85,510,111"/>
-<area shape="rect" id="Node000013" href="$cycle_8cpp.html#a150c30dece11e1ac7642ee384e630488" title=" " alt="" coords="614,107,705,133"/>
-<area shape="poly" id="edge15_Node000012_Node000013" title=" " alt="" coords="508,117,601,119,596,121,509,123"/>
-<area shape="rect" id="Node000014" href="$group__kernel__sched.html#gaf29142bc02aa5e3b5b34c749d1ff462c" title="Get the number of ticks since start&#45;up." alt="" coords="603,157,716,184"/>
-<area shape="poly" id="edge16_Node000012_Node000014" title=" " alt="" coords="509,129,592,153,587,153,509,135"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,184,141,226"/>
+<area shape="rect" id="Node000002" href="$group__kernel__sync.html#ga6f5773b8b176c71103e6822173668f4a" title="Enter a critical section by disabling interrupts." alt="" coords="596,14,691,41"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,181,147,142,215,94,296,48,339,29,383,14,434,5,487,3,537,6,583,14,578,15,536,11,487,8,435,10,385,20,341,34,298,53,218,99,150,146,101,185"/>
+<area shape="rect" id="Node000003" href="$group__kernel__sched.html#gadf725ebd3414f15da4694c553da1fd62" title="Run the highest&#45;priority ready task." alt="" coords="189,192,336,218"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="140,203,175,204,171,206,142,207"/>
+<area shape="rect" id="Node000008" href="$group__kernel__task.html#ga34b1f57c75b209b8ab8585de2382246d" title="Change a task&#39;s state if the transition is allowed." alt="" coords="408,369,515,396"/>
+<area shape="poly" id="edge15_Node000001_Node000008" title=" " alt="" coords="115,224,235,286,385,355,404,364,398,363,383,359,233,291,114,230"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="268,190,283,160,308,121,341,82,383,51,432,31,484,21,535,17,583,20,578,22,535,22,485,26,433,36,385,55,345,86,312,124,288,163,272,193"/>
+<area shape="rect" id="Node000004" href="$group__kernel__sync.html#ga03aeacdf273776d68fc5cc62eb3e679b" title="Leave a critical section." alt="" coords="600,116,687,142"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="289,189,332,169,383,152,436,141,489,134,587,129,582,131,490,139,437,146,385,157,334,174,291,193"/>
+<area shape="rect" id="Node000005" href="$scheduler_8cpp.html#a38f6887f24d8f66cb4fa18ca342e192c" title=" " alt="" coords="384,217,539,244"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="336,212,371,218,366,219,337,217"/>
+<area shape="rect" id="Node000006" href="$scheduler_8cpp.html#aaf7dbaa628da53b131cfe008fb72b06b" title=" " alt="" coords="386,268,537,294"/>
+<area shape="poly" id="edge6_Node000003_Node000006" title=" " alt="" coords="295,216,385,253,405,262,400,262,383,258,294,221"/>
+<area shape="rect" id="Node000007" href="$group__kernel__task.html#gaba7b47d16137c23fe6ef77263d20d230" title="Get the currently running task." alt="" coords="415,318,508,345"/>
+<area shape="poly" id="edge7_Node000003_Node000007" title=" " alt="" coords="277,216,323,259,353,283,385,304,403,315,398,314,383,309,350,287,320,263,276,221"/>
+<area shape="poly" id="edge8_Node000003_Node000008" title=" " alt="" coords="274,216,329,292,360,330,386,355,396,364,391,362,382,359,356,334,325,295,272,221"/>
+<area shape="rect" id="Node000009" href="$group__kernel__task.html#gad329b7954092592c9838fe0be648103c" title="Switch the CPU from one task to another." alt="" coords="416,166,507,193"/>
+<area shape="poly" id="edge9_Node000003_Node000009" title=" " alt="" coords="336,193,403,186,398,188,337,198"/>
+<area shape="rect" id="Node000011" href="$group__kernel__trace.html#gafb93f5adf8c60b90782f6bb6b9de6082" title="Record an event." alt="" coords="415,65,508,92"/>
+<area shape="poly" id="edge11_Node000003_Node000011" title=" " alt="" coords="277,189,323,150,383,108,410,97,406,100,385,113,326,154,280,193"/>
+<area shape="rect" id="Node000010" href="$group__kernel__ctx.html#ga64f0a5ef8811aaa919e80ace7d8d8e47" title="Save the current context and resume another one." alt="" coords="589,166,698,193"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="507,177,576,179,571,180,508,182"/>
+<area shape="poly" id="edge12_Node000011_Node000002" title=" " alt="" coords="508,63,583,44,578,46,510,68"/>
+<area shape="poly" id="edge13_Node000011_Node000004" title=" " alt="" coords="509,89,588,112,582,113,509,94"/>
+<area shape="rect" id="Node000012" href="$group__kernel__sched.html#gaf29142bc02aa5e3b5b34c749d1ff462c" title="Get the number of ticks since start&#45;up." alt="" coords="587,65,700,92"/>
+<area shape="poly" id="edge14_Node000011_Node000012" title=" " alt="" coords="508,76,574,78,569,79,509,81"/>
 </map>

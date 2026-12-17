@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['architecture_2emd_0',['architecture.md',['../architecture_8md.html',1,'']]]
+  ['context_5fswitch_2eh_0',['context_switch.h',['../context__switch_8h.html',1,'']]],
+  ['critical_2eh_1',['critical.h',['../critical_8h.html',1,'']]]
 ];

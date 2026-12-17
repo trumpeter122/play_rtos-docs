@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['next_5frelease_5ftick_0',['next_release_tick',['../structtcb__t.html#a7abbe52ba8c4567cc75687abfb0e3940',1,'tcb_t']]]
+  ['period_5fticks_0',['period_ticks',['../structtcb__t.html#acafbb8257c846573bc023cff83962b58',1,'tcb_t']]],
+  ['priority_1',['priority',['../structtcb__t.html#a09ae1a47b57752388c96da17a595f7c1',1,'tcb_t']]]
 ];
