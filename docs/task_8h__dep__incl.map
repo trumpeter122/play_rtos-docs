@@ -1,0 +1,21 @@
+<map id="src/kernel/task.h" name="src/kernel/task.h">
+<area shape="rect" id="Node000001" title="Task control blocks, task stacks and the task state machine." alt="" coords="182,5,300,32"/>
+<area shape="rect" id="Node000002" href="$context__switch_8h.html" title="Low&#45;level task context switch, implemented in context_switch.S." alt="" coords="19,80,145,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="201,41,124,82,121,77,204,37"/>
+<area shape="rect" id="Node000003" href="$task_8cpp.html" title=" " alt="" coords="5,171,138,197"/>
+<area shape="poly" id="edge11_Node000001_Node000003" title=" " alt="" coords="226,43,196,84,159,125,126,151,94,172,91,168,122,147,155,121,192,81,222,46"/>
+<area shape="rect" id="Node000004" href="$scheduler_8cpp.html" title=" " alt="" coords="162,171,325,197"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="243,46,246,171,241,169,239,49"/>
+<area shape="rect" id="Node000005" href="$scheduler_8h.html" title="Fixed&#45;priority preemptive scheduler." alt="" coords="279,88,427,115"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="271,38,338,87,333,88,270,44"/>
+<area shape="rect" id="Node000008" href="$semaphore_8h.html" title="Binary semaphore with FIFO wake&#45;up." alt="" coords="484,88,641,115"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="306,34,514,86,509,89,306,39"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="80,136,76,171,71,169,75,140"/>
+<area shape="poly" id="edge7_Node000005_Node000003" title=" " alt="" coords="295,122,116,173,115,168,293,117"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="326,123,262,173,259,168,321,125"/>
+<area shape="rect" id="Node000006" href="$semaphore_8cpp.html" title=" " alt="" coords="508,171,680,197"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="405,117,559,170,554,170,404,122"/>
+<area shape="rect" id="Node000007" href="$trace_8cpp.html" title=" " alt="" coords="349,171,485,197"/>
+<area shape="poly" id="edge8_Node000005_Node000007" title=" " alt="" coords="373,124,410,171,405,170,371,129"/>
+<area shape="poly" id="edge10_Node000008_Node000006" title=" " alt="" coords="574,127,592,172,587,169,571,131"/>
+</map>

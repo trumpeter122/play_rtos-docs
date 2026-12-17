@@ -1,0 +1,5 @@
+<map id="task_launch" name="task_launch">
+<area shape="rect" id="Node000001" title="Start running the first task." alt="" coords="5,5,97,32"/>
+<area shape="rect" id="Node000002" href="$group__kernel__ctx.html#ga1301c7873ae705fccb09679fb33b60af" title="Resume a context without saving the current one." alt="" coords="145,5,254,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,16,132,18,126,19,97,21"/>
+</map>

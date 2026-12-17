@@ -1,0 +1,7 @@
+<map id="sem_t" name="sem_t">
+<area shape="rect" id="Node000001" title="Binary semaphore with a FIFO list of blocked tasks." alt="" coords="30,203,88,229"/>
+<area shape="rect" id="Node000002" href="$structtcb__t.html" title="Task control block (TCB)." alt="" coords="34,104,84,131"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="61,145,62,203,56,202,57,148"/>
+<area shape="rect" id="Node000003" href="$structtask__context__t.html" title="Saved RV32 task context (RISC&#45;V, ilp32 ABI, machine mode)." alt="" coords="5,5,113,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="60,45,62,104,56,103,58,50"/>
+</map>

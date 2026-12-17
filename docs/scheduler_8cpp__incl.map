@@ -1,0 +1,16 @@
+<map id="src/kernel/scheduler.cpp" name="src/kernel/scheduler.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="18,5,180,32"/>
+<area shape="rect" id="Node000002" href="$scheduler_8h.html" title="Fixed&#45;priority preemptive scheduler." alt="" coords="56,80,143,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,30,102,65,97,64,99,35"/>
+<area shape="rect" id="Node000003" href="$task_8h.html" title="Task control blocks, task stacks and the task state machine." alt="" coords="5,155,63,181"/>
+<area shape="poly" id="edge8_Node000001_Node000003" title=" " alt="" coords="82,35,64,55,46,81,37,110,35,140,30,139,32,110,41,79,60,51,84,30"/>
+<area shape="rect" id="Node000006" href="$critical_8h.html" title="Critical sections by masking interrupts." alt="" coords="167,80,237,107"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="117,30,174,70,169,72,117,35"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="87,110,57,145,53,142,89,105"/>
+<area shape="rect" id="Node000005" href="$trace_8h.html" title="In&#45;memory event trace of scheduling decisions." alt="" coords="87,155,149,181"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="103,105,114,140,108,139,102,110"/>
+<area shape="rect" id="Node000004" href="$types_8h.html" title=" " alt="" coords="70,229,166,256"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="50,179,94,218,90,220,48,184"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="120,180,120,215,116,213,116,184"/>
+<area shape="poly" id="edge7_Node000006_Node000004" title=" " alt="" coords="199,105,163,183,139,219,135,215,158,180,195,108"/>
+</map>

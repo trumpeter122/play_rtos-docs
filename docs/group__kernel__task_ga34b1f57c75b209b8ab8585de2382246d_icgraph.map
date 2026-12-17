@@ -1,0 +1,34 @@
+<map id="task_set_state" name="task_set_state">
+<area shape="rect" id="Node000001" title="Change a task&#39;s state if the transition is allowed." alt="" coords="885,181,992,208"/>
+<area shape="rect" id="Node000002" href="$group__kernel__sched.html#ga0c1f06be3fbad5b0da633c8028ea439c" title="Block the calling task for a number of ticks." alt="" coords="509,5,624,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="919,167,885,122,862,99,836,80,783,55,727,38,672,28,625,23,624,18,673,23,728,33,785,50,838,75,865,95,889,119,924,169"/>
+<area shape="rect" id="Node000003" href="$group__kernel__sched.html#gadf725ebd3414f15da4694c553da1fd62" title="Run the highest&#45;priority ready task." alt="" coords="690,156,837,183"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="867,185,838,183,837,177,872,185"/>
+<area shape="rect" id="Node000004" href="$group__kernel__sched.html#ga0e191c376c22b3d5ca4918ffe1797094" title="Advance the system tick." alt="" coords="514,56,619,83"/>
+<area shape="poly" id="edge15_Node000001_Node000004" title=" " alt="" coords="911,170,878,143,836,117,780,97,722,84,620,73,619,68,723,79,782,92,838,112,881,138,917,171"/>
+<area shape="rect" id="Node000005" href="$group__kernel__sched.html#ga556d7aae9dbbc1b0600af8000450430d" title="Block the calling periodic task until its next release." alt="" coords="491,108,642,135"/>
+<area shape="poly" id="edge16_Node000001_Node000005" title=" " alt="" coords="900,173,870,159,836,147,787,135,736,128,643,123,642,117,736,123,788,130,838,141,873,155,905,173"/>
+<area shape="rect" id="Node000006" href="$group__kernel__sync.html#ga3cf2f18f155009756c05c7ddcc8c824a" title="Give the semaphore, waking the longest&#45;waiting task if there is one." alt="" coords="528,161,605,188"/>
+<area shape="poly" id="edge17_Node000001_Node000006" title=" " alt="" coords="867,198,784,201,689,197,606,185,605,180,690,192,784,196,872,197"/>
+<area shape="rect" id="Node000007" href="$group__kernel__sync.html#gaba3586ba5d75f82071f18b1b4e3b61f2" title="Take the semaphore, blocking the calling task until it is available." alt="" coords="527,216,606,243"/>
+<area shape="poly" id="edge18_Node000001_Node000007" title=" " alt="" coords="867,202,606,228,606,223,872,200"/>
+<area shape="rect" id="Node000008" href="$task_8cpp.html#ae2db645db5a5c695308e8f3e41ea25f7" title=" " alt="" coords="499,275,634,317"/>
+<area shape="poly" id="edge19_Node000001_Node000008" title=" " alt="" coords="876,212,838,225,635,280,634,275,836,220,871,213"/>
+<area shape="rect" id="Node000013" href="$group__kernel__sched.html#gac3343b89813d780e5cb54d5e0b013d35" title="Start multitasking." alt="" coords="19,333,129,360"/>
+<area shape="poly" id="edge14_Node000001_Node000013" title=" " alt="" coords="913,217,853,265,771,316,724,339,673,357,621,370,568,375,384,375,246,368,129,356,130,351,247,363,384,369,568,369,620,365,672,352,722,334,769,311,850,260,908,219"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="741,143,698,95,671,69,640,46,619,35,619,30,643,42,674,65,702,92,746,144"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="727,147,687,124,641,98,611,86,611,81,643,94,690,119,732,147"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="688,152,624,138,624,133,694,152"/>
+<area shape="poly" id="edge6_Node000003_Node000006" title=" " alt="" coords="671,172,606,176,605,171,677,171"/>
+<area shape="poly" id="edge7_Node000003_Node000007" title=" " alt="" coords="705,187,607,220,605,215,700,188"/>
+<area shape="poly" id="edge8_Node000003_Node000008" title=" " alt="" coords="734,191,643,257,610,277,608,272,640,252,729,193"/>
+<area shape="rect" id="Node000009" href="$group__kernel__task.html#gabfbeea54b2fbf7102482ab0c80aa023c" title="Terminate a task and switch to another one." alt="" coords="348,308,423,335"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="486,307,424,319,423,314,481,308"/>
+<area shape="rect" id="Node000010" href="$task_8cpp.html#aa0fb77fe4f68c6d2d1f2118f0ca60b82" title=" " alt="" coords="328,257,443,284"/>
+<area shape="poly" id="edge10_Node000008_Node000010" title=" " alt="" coords="481,285,444,281,444,276,486,284"/>
+<area shape="rect" id="Node000011" href="$group__kernel__task.html#gab0854bcdaad31c0850be30b26cb5759a" title="Create a task." alt="" coords="191,271,280,297"/>
+<area shape="poly" id="edge11_Node000010_Node000011" title=" " alt="" coords="310,278,281,283,280,277,315,277"/>
+<area shape="rect" id="Node000012" href="$group__kernel__sched.html#ga4c11fbab4082497a7378d208d849dbbf" title="Create a task and register it with the scheduler." alt="" coords="5,271,143,297"/>
+<area shape="poly" id="edge12_Node000011_Node000012" title=" " alt="" coords="173,285,143,287,142,281,178,283"/>
+<area shape="poly" id="edge13_Node000011_Node000013" title=" " alt="" coords="187,303,111,335,109,330,182,304"/>
+</map>

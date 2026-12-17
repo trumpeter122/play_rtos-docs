@@ -1,0 +1,7 @@
+<map id="context_launch" name="context_launch">
+<area shape="rect" id="Node000001" title="Resume a context without saving the current one." alt="" coords="303,5,412,32"/>
+<area shape="rect" id="Node000002" href="$group__kernel__task.html#ga8f623c24c1b16addfe981f942b70a919" title="Start running the first task." alt="" coords="164,5,255,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="285,19,255,21,255,16,290,19"/>
+<area shape="rect" id="Node000003" href="$group__kernel__sched.html#gac3343b89813d780e5cb54d5e0b013d35" title="Start multitasking." alt="" coords="5,5,116,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="145,19,116,21,116,16,151,18"/>
+</map>

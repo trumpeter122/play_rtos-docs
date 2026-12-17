@@ -1,0 +1,7 @@
+<map id="task_switch" name="task_switch">
+<area shape="rect" id="Node000001" title="Switch the CPU from one task to another." alt="" coords="5,31,97,57"/>
+<area shape="rect" id="Node000002" href="$group__kernel__ctx.html#ga64f0a5ef8811aaa919e80ace7d8d8e47" title="Save the current context and resume another one." alt="" coords="162,5,272,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="96,34,149,28,144,31,98,40"/>
+<area shape="rect" id="Node000003" href="$interrupt_8cpp.html#a499790595e53f7655d307abee58de692" title=" " alt="" coords="145,56,289,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="97,48,132,55,127,57,97,54"/>
+</map>

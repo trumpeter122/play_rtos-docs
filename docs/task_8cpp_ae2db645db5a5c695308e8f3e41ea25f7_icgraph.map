@@ -1,0 +1,13 @@
+<map id="task_terminate_and_yield" name="task_terminate_and_yield">
+<area shape="rect" id="Node000001" title=" " alt="" coords="491,23,627,65"/>
+<area shape="rect" id="Node000002" href="$group__kernel__task.html#gabfbeea54b2fbf7102482ab0c80aa023c" title="Terminate a task and switch to another one." alt="" coords="348,5,423,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="473,32,423,27,423,21,479,32"/>
+<area shape="rect" id="Node000003" href="$task_8cpp.html#aa0fb77fe4f68c6d2d1f2118f0ca60b82" title=" " alt="" coords="328,56,443,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="478,56,444,64,443,58,473,57"/>
+<area shape="rect" id="Node000004" href="$group__kernel__task.html#gab0854bcdaad31c0850be30b26cb5759a" title="Create a task." alt="" coords="191,56,280,83"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="310,70,281,72,280,67,315,69"/>
+<area shape="rect" id="Node000005" href="$group__kernel__sched.html#ga4c11fbab4082497a7378d208d849dbbf" title="Create a task and register it with the scheduler." alt="" coords="5,31,143,57"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="173,60,143,57,143,52,178,59"/>
+<area shape="rect" id="Node000006" href="$group__kernel__sched.html#gac3343b89813d780e5cb54d5e0b013d35" title="Start multitasking." alt="" coords="19,81,129,108"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="173,79,130,89,129,83,178,78"/>
+</map>

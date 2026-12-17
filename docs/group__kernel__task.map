@@ -1,0 +1,4 @@
+<map id="Tasks" name="Tasks">
+<area shape="rect" id="Node000002" href="$group__kernel.html" title="Tasks, scheduler, synchronization and tracing." alt="" coords="5,5,64,32"/>
+<area shape="rect" id="Node000001" title="Task control blocks, stacks, state machine and the current task." alt="" coords="112,5,168,32"/>
+</map>

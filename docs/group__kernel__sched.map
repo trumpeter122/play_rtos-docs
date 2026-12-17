@@ -1,0 +1,4 @@
+<map id="Scheduler" name="Scheduler">
+<area shape="rect" id="Node000002" href="$group__kernel.html" title="Tasks, scheduler, synchronization and tracing." alt="" coords="5,5,64,32"/>
+<area shape="rect" id="Node000001" title="Fixed&#45;priority preemptive scheduling, ticks, delays and periodic tasks." alt="" coords="112,5,191,32"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="task_stack_init" name="task_stack_init">
+<area shape="rect" id="Node000001" title="Initialize a TCB and build the task&#39;s initial stack frame." alt="" coords="328,31,437,57"/>
+<area shape="rect" id="Node000002" href="$group__kernel__task.html#gab0854bcdaad31c0850be30b26cb5759a" title="Create a task." alt="" coords="191,31,280,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="310,44,281,47,281,41,315,44"/>
+<area shape="rect" id="Node000003" href="$group__kernel__sched.html#ga4c11fbab4082497a7378d208d849dbbf" title="Create a task and register it with the scheduler." alt="" coords="5,5,143,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="173,35,143,32,143,27,178,34"/>
+<area shape="rect" id="Node000004" href="$group__kernel__sched.html#gac3343b89813d780e5cb54d5e0b013d35" title="Start multitasking." alt="" coords="19,56,129,83"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="173,54,130,63,129,58,178,53"/>
+</map>

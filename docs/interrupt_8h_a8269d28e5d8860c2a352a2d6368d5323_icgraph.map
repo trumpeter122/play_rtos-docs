@@ -1,0 +1,7 @@
+<map id="interrupt_in_isr" name="interrupt_in_isr">
+<area shape="rect" id="Node000001" title=" " alt="" coords="132,31,238,57"/>
+<area shape="rect" id="Node000002" href="$group__kernel__sync.html#ga3cf2f18f155009756c05c7ddcc8c824a" title="Give the semaphore, waking the longest&#45;waiting task if there is one." alt="" coords="6,5,83,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="114,33,84,28,83,23,118,31"/>
+<area shape="rect" id="Node000003" href="$group__kernel__sync.html#gaba3586ba5d75f82071f18b1b4e3b61f2" title="Take the semaphore, blocking the calling task until it is available." alt="" coords="5,56,84,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="114,57,85,65,83,60,119,56"/>
+</map>

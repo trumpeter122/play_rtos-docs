@@ -1,0 +1,8 @@
+<map id="Kernel" name="Kernel">
+<area shape="rect" id="Node000001" title="Tasks, scheduler, synchronization and tracing." alt="" coords="5,107,64,133"/>
+<area shape="rect" id="Node000004" href="$group__kernel__ctx.html" title="Low&#45;level save/restore of a task&#39;s CPU context (assembly)." alt="" coords="114,5,224,32"/>
+<area shape="rect" id="Node000003" href="$group__kernel__sched.html" title="Fixed&#45;priority preemptive scheduling, ticks, delays and periodic tasks." alt="" coords="129,56,208,83"/>
+<area shape="rect" id="Node000005" href="$group__kernel__sync.html" title="Critical sections and semaphores." alt="" coords="112,107,226,133"/>
+<area shape="rect" id="Node000002" href="$group__kernel__task.html" title="Task control blocks, stacks, state machine and the current task." alt="" coords="141,157,197,184"/>
+<area shape="rect" id="Node000006" href="$group__kernel__trace.html" title="In&#45;memory event trace of scheduling decisions." alt="" coords="137,208,201,235"/>
+</map>

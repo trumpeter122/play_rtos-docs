@@ -1,0 +1,24 @@
+<map id="src/kernel/task.cpp" name="src/kernel/task.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="141,5,273,32"/>
+<area shape="rect" id="Node000002" href="$task_8h.html" title="Task control blocks, task stacks and the task state machine." alt="" coords="200,155,257,181"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="212,30,226,80,231,140,226,138,221,80,210,35"/>
+<area shape="rect" id="Node000004" href="$context__switch_8h.html" title="Low&#45;level task context switch, implemented in context_switch.S." alt="" coords="286,80,406,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="231,30,311,72,305,73,231,35"/>
+<area shape="rect" id="Node000005" href="$critical_8h.html" title="Critical sections by masking interrupts." alt="" coords="5,155,76,181"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="175,34,140,55,102,82,76,112,56,142,52,140,72,108,99,78,137,50,179,31"/>
+<area shape="rect" id="Node000006" href="$interrupt_8h.html" title=" " alt="" coords="430,80,552,107"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="257,30,429,74,424,77,257,35"/>
+<area shape="rect" id="Node000008" href="$scheduler_8h.html" title="Fixed&#45;priority preemptive scheduler." alt="" coords="124,80,211,107"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="202,30,184,68,179,65,199,35"/>
+<area shape="rect" id="Node000009" href="$trace_8h.html" title="In&#45;memory event trace of scheduling decisions." alt="" coords="108,155,170,181"/>
+<area shape="poly" id="edge13_Node000001_Node000009" title=" " alt="" coords="168,35,139,54,125,66,114,81,109,96,110,111,124,142,118,142,105,112,104,95,109,79,121,63,136,49,172,31"/>
+<area shape="rect" id="Node000003" href="$types_8h.html" title=" " alt="" coords="91,229,187,256"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="215,181,168,222,165,217,210,183"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="328,106,263,149,260,144,323,108"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="59,179,112,219,108,221,57,184"/>
+<area shape="rect" id="Node000007" href="$interrupt__sources_8h.html" title=" " alt="" coords="425,155,557,181"/>
+<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="493,105,493,141,489,138,489,109"/>
+<area shape="poly" id="edge10_Node000008_Node000002" title=" " alt="" coords="179,105,211,143,206,143,177,110"/>
+<area shape="poly" id="edge11_Node000008_Node000009" title=" " alt="" coords="164,105,152,142,147,139,161,109"/>
+<area shape="poly" id="edge12_Node000009_Node000003" title=" " alt="" coords="141,180,142,215,137,213,137,184"/>
+</map>

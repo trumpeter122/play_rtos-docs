@@ -1,0 +1,27 @@
+var searchData=
+[
+  ['task_5fstate_5fblocked_0',['TASK_STATE_BLOCKED',['../group__kernel__task.html#gga2cb84aa57ac273f4df157cfb2927322ba698acec7b2725136b8a9ec7f2135effb',1,'task.h']]],
+  ['task_5fstate_5fready_1',['TASK_STATE_READY',['../group__kernel__task.html#gga2cb84aa57ac273f4df157cfb2927322ba7599a95a86e9c5e3d5a968a793cbf6a0',1,'task.h']]],
+  ['task_5fstate_5frunning_2',['TASK_STATE_RUNNING',['../group__kernel__task.html#gga2cb84aa57ac273f4df157cfb2927322ba169adc0116f5c61af55d2dd88709ea4e',1,'task.h']]],
+  ['task_5fstate_5fterminated_3',['TASK_STATE_TERMINATED',['../group__kernel__task.html#gga2cb84aa57ac273f4df157cfb2927322ba857642c9d10c66940523b4ee22b83c02',1,'task.h']]],
+  ['trace_5fevent_5fcount_4',['TRACE_EVENT_COUNT',['../group__kernel__trace.html#ggab02e9e69539d60297cedb38c2193a453ab281b4e56645ff32b26f9631d69f8c0e',1,'trace.h']]],
+  ['trace_5freason_5fdelay_5',['TRACE_REASON_DELAY',['../group__kernel__trace.html#ggaa69c6897a8e36ef67da69e67517f32e7ae9718be92ba07a61f9555bfab39ab23f',1,'trace.h']]],
+  ['trace_5freason_5fperiod_5fwait_6',['TRACE_REASON_PERIOD_WAIT',['../group__kernel__trace.html#ggaa69c6897a8e36ef67da69e67517f32e7a3b3b529d93dc121b8d23fae50029df9f',1,'trace.h']]],
+  ['trace_5freason_5fsem_5fblock_7',['TRACE_REASON_SEM_BLOCK',['../group__kernel__trace.html#ggaa69c6897a8e36ef67da69e67517f32e7a8d23cf0c0d6f8e55241197acd30e1670',1,'trace.h']]],
+  ['trace_5freason_5fsem_5fwake_8',['TRACE_REASON_SEM_WAKE',['../group__kernel__trace.html#ggaa69c6897a8e36ef67da69e67517f32e7aaebcee69087098a5d0a00a33dac71bd9',1,'trace.h']]],
+  ['trace_5freason_5fstart_9',['TRACE_REASON_START',['../group__kernel__trace.html#ggaa69c6897a8e36ef67da69e67517f32e7a8832a68e7ada5d9053d2b39a57d26b0c',1,'trace.h']]],
+  ['trace_5freason_5fterminate_10',['TRACE_REASON_TERMINATE',['../group__kernel__trace.html#ggaa69c6897a8e36ef67da69e67517f32e7a32ceeb8dbdfae166325420fe8c0eb9bc',1,'trace.h']]],
+  ['trace_5freason_5ftick_11',['TRACE_REASON_TICK',['../group__kernel__trace.html#ggaa69c6897a8e36ef67da69e67517f32e7af732a2019c81b467b2829483fdc3cf9c',1,'trace.h']]],
+  ['trace_5ftask_5fblocked_12',['TRACE_TASK_BLOCKED',['../group__kernel__trace.html#ggab02e9e69539d60297cedb38c2193a453ae7d0fdd8c70a13447ce4ecbd254e6505',1,'trace.h']]],
+  ['trace_5ftask_5fcreate_13',['TRACE_TASK_CREATE',['../group__kernel__trace.html#ggab02e9e69539d60297cedb38c2193a453a3ebecae9f191c0d6e36033a41df7cba9',1,'trace.h']]],
+  ['trace_5ftask_5fdelay_14',['TRACE_TASK_DELAY',['../group__kernel__trace.html#ggab02e9e69539d60297cedb38c2193a453ae89ff1d327a7cc9058d41b8706f109bd',1,'trace.h']]],
+  ['trace_5ftask_5fready_15',['TRACE_TASK_READY',['../group__kernel__trace.html#ggab02e9e69539d60297cedb38c2193a453ab7fe43593b18ff836449b6beb400c8df',1,'trace.h']]],
+  ['trace_5ftask_5frelease_16',['TRACE_TASK_RELEASE',['../group__kernel__trace.html#ggab02e9e69539d60297cedb38c2193a453aa4f8aa01ca65267246656cd99dbd026a',1,'trace.h']]],
+  ['trace_5ftask_5frelease_5fmissed_17',['TRACE_TASK_RELEASE_MISSED',['../group__kernel__trace.html#ggab02e9e69539d60297cedb38c2193a453ab1a2ccd20300618fa19154647804c9a1',1,'trace.h']]],
+  ['trace_5ftask_5fswitched_5fin_18',['TRACE_TASK_SWITCHED_IN',['../group__kernel__trace.html#ggab02e9e69539d60297cedb38c2193a453aa19e342597404f98288bcee5df0a7205',1,'trace.h']]],
+  ['trace_5ftask_5fswitched_5fout_19',['TRACE_TASK_SWITCHED_OUT',['../group__kernel__trace.html#ggab02e9e69539d60297cedb38c2193a453ad82ad3d3f48146f0d81af7964849181d',1,'trace.h']]],
+  ['trace_5fwait_5fdelay_20',['TRACE_WAIT_DELAY',['../group__kernel__trace.html#gga224bfc46dca5628c201cd0e4841256d0acc8a0866e63f9e064133f3443e5ebb5e',1,'trace.h']]],
+  ['trace_5fwait_5fnone_21',['TRACE_WAIT_NONE',['../group__kernel__trace.html#gga224bfc46dca5628c201cd0e4841256d0ac76f2bec6fbca0a95835d5e6aacf5407',1,'trace.h']]],
+  ['trace_5fwait_5fperiod_22',['TRACE_WAIT_PERIOD',['../group__kernel__trace.html#gga224bfc46dca5628c201cd0e4841256d0a91d92da728aa9bd66e4ff955fd9b6935',1,'trace.h']]],
+  ['trace_5fwait_5fsem_23',['TRACE_WAIT_SEM',['../group__kernel__trace.html#gga224bfc46dca5628c201cd0e4841256d0a713289fb6ce4ef5a4c14a97e7083ed94',1,'trace.h']]]
+];

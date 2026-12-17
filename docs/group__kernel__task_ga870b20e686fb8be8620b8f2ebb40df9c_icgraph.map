@@ -1,0 +1,5 @@
+<map id="task_lifecycle_lock" name="task_lifecycle_lock">
+<area shape="rect" id="Node000001" title="Forbid further task creation." alt="" coords="164,5,296,32"/>
+<area shape="rect" id="Node000002" href="$group__kernel__sched.html#gac3343b89813d780e5cb54d5e0b013d35" title="Start multitasking." alt="" coords="5,5,116,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="145,19,116,21,116,16,151,18"/>
+</map>
